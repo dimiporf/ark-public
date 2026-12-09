@@ -1,0 +1,955 @@
+{
+  "id": "ark.first_aid.en",
+  "version": 7,
+  "encoding": "UTF-8",
+  "scope": "General first-aid orientation. Not a substitute for emergency services or professional training.",
+  "passages": [
+    {
+      "id": "scene-safety",
+      "title": "First aid: check safety and get help",
+      "terms": [
+        "first aid",
+        "unresponsive",
+        "not breathing",
+        "gasping",
+        "scene safety"
+      ],
+      "text": "First check that the scene is safe for you and the injured person. If the person is unresponsive, is not breathing normally or is only gasping, has life-threatening bleeding, or has another immediate life threat, contact local emergency services now. Follow the emergency dispatcher’s instructions. Give care only within your training and keep checking the person.",
+      "source": "American Red Cross · First Aid Steps",
+      "url": "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; emergency contact details vary by location",
+      "risk": "emergency",
+      "topicId": "scene-safety",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "severe-bleeding",
+      "title": "Life-threatening external bleeding",
+      "terms": [
+        "bleeding",
+        "blood",
+        "wound",
+        "tourniquet",
+        "bleed"
+      ],
+      "text": "For life-threatening external bleeding, call local emergency services. Apply firm, continuous direct pressure to the wound with gauze or a clean cloth. Do not remove an embedded object; press around it. A tourniquet for life-threatening bleeding from an arm or leg, or packing a suitable wound, should be used only if available and you are trained, following its instructions. Keep pressure on until help takes over.",
+      "source": "American Red Cross · Life-Threatening External Bleeding",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; seek local emergency care",
+      "risk": "emergency",
+      "topicId": "severe-bleeding",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "adult-child-choking",
+      "title": "Severe choking: adult or child",
+      "terms": [
+        "choking",
+        "choke",
+        "cannot speak or breathe",
+        "cannot breathe effectively",
+        "airway",
+        "thrust",
+        "back blows"
+      ],
+      "text": "If an adult or child cannot cough, speak, or breathe effectively, treat it as severe choking and contact local emergency services. Current Red Cross guidance uses cycles of 5 back blows followed by 5 abdominal thrusts; pregnancy or a body size that prevents abdominal thrusts calls for chest thrusts instead. If the person becomes unresponsive, begin CPR if trained and follow dispatcher instructions. Do not do a blind finger sweep. Guidance differs for infants.",
+      "source": "American Red Cross · Adult and Child Choking",
+      "url": "https://www.redcross.org/take-a-class/learn-fa-adult-child-choking.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Technique guidance varies by training authority; infants require different steps",
+      "risk": "emergency",
+      "topicId": "adult-child-choking",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "infant-choking",
+      "title": "Severe choking: infant under one year",
+      "terms": [
+        "infant choking",
+        "baby choking",
+        "choking baby"
+      ],
+      "text": "For a responsive infant with severe choking, contact local emergency services and follow your current certified first-aid training. American Red Cross guidance uses 5 back blows alternating with 5 chest thrusts for infants; do not use abdominal thrusts. If the infant becomes unresponsive, start infant CPR if trained, call for emergency help, and follow dispatcher instructions. Do not do a blind finger sweep.",
+      "source": "American Red Cross · Infant Choking",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Technique guidance varies by training authority",
+      "risk": "emergency",
+      "topicId": "infant-choking",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "burns",
+      "title": "Thermal burns: immediate first aid",
+      "terms": [
+        "burn",
+        "burns",
+        "scald",
+        "hot water",
+        "hot liquid",
+        "hot oil",
+        "steam",
+        "steam burn",
+        "thermal burn"
+      ],
+      "text": "Stop the burning process and move away from the heat if safe. Cool a thermal burn with clean, cool running water; do not use ice, butter, oil, or toothpaste. Remove jewellery and loose clothing near the burn, but do not pull away anything stuck to skin. Cover loosely with a clean non-fluffy dressing. Get urgent medical help for deep or large burns, burns to the face, hands, feet, genitals or major joints, chemical or electrical burns, or breathing difficulty. Do not delay emergency care to cool a severe burn.",
+      "source": "World Health Organization · Burns fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/burns/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; chemical burns need specific decontamination advice",
+      "risk": "emergency",
+      "topicId": "burns",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "anaphylaxis",
+      "title": "Possible anaphylaxis",
+      "terms": [
+        "anaphylaxis",
+        "allergic reaction",
+        "allergy",
+        "swollen tongue",
+        "swelling",
+        "breathing difficulty",
+        "trouble breathing",
+        "throat swelling",
+        "after eating",
+        "adrenaline",
+        "epinephrine"
+      ],
+      "text": "Sudden tongue or throat swelling, breathing difficulty, collapse, or rapidly worsening symptoms after possible allergen exposure may be anaphylaxis: contact local emergency services immediately. Help use the person’s prescribed adrenaline auto-injector according to its label/action plan. Help them lie flat with legs raised if tolerated; if breathing is difficult, allow them to sit with legs outstretched; if the person is pregnant, position them on their left side. Do not let them stand or walk. Follow dispatcher instructions; a second prescribed injector may be needed if symptoms persist, according to their plan.",
+      "source": "NHS · Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General first aid; follow the person’s prescribed action plan and local dispatcher",
+      "risk": "emergency",
+      "topicId": "anaphylaxis",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "poisoning",
+      "title": "Possible poisoning or harmful exposure",
+      "terms": [
+        "poison",
+        "poisoning",
+        "swallowed",
+        "ingested",
+        "chemical exposure",
+        "overdose"
+      ],
+      "text": "If someone may have swallowed or been exposed to a poison, contact your local poison information service or emergency services promptly; the correct advice depends on the substance, amount, route, time, and person. Do not induce vomiting or give food, drink, or a home remedy unless a poison specialist or clinician tells you to. Keep the product container or label available. If the person collapses, has a seizure, or has trouble breathing, contact emergency services immediately.",
+      "source": "Poison Control · Immediate Assistance",
+      "url": "https://www.poison.org/need-immediate-assistance",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Poison service numbers differ by country; use local service",
+      "risk": "emergency",
+      "topicId": "poisoning",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "snakebite",
+      "title": "Possible venomous snakebite",
+      "terms": [
+        "snakebite",
+        "snake bite",
+        "venomous snake",
+        "snake venom",
+        "bitten by a snake",
+        "snake bit me"
+      ],
+      "text": "Treat a suspected venomous snakebite as an emergency and get medical care immediately, even if symptoms have not started. Keep the person calm and as still as possible; remove rings, watches, or tight items near the bite before swelling. Cover the bite loosely with a clean, dry dressing. Do not cut or suck the wound, apply ice, use an electric shock, or tie a tourniquet. Do not try to catch the snake.",
+      "source": "CDC/NIOSH · Venomous Snakes",
+      "url": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; species and treatment vary by region",
+      "risk": "emergency",
+      "topicId": "snakebite",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "heat-stroke",
+      "title": "Possible heat stroke",
+      "terms": [
+        "heat stroke",
+        "heatstroke",
+        "heat exposure",
+        "heat illness",
+        "heat exhaustion",
+        "very hot",
+        "hot and confused",
+        "heat seizure"
+      ],
+      "text": "Confusion, altered mental state, seizure, collapse, or loss of consciousness in heat can signal heat stroke, a life-threatening emergency. Contact local emergency services immediately. Move the person to a cooler place and begin rapid cooling with cold water, wet cloths, or fanning while help is coming. Do not give anything to drink to someone who is confused, unconscious, or unable to swallow safely. Follow dispatcher instructions.",
+      "source": "CDC/NIOSH · Heat-related Illnesses",
+      "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; emergency contact details vary by location",
+      "risk": "emergency",
+      "topicId": "heat-stroke",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "hypothermia",
+      "title": "Possible hypothermia",
+      "terms": [
+        "hypothermia",
+        "cold exposure",
+        "very cold",
+        "shivering"
+      ],
+      "text": "Confusion, slurred speech, unusual drowsiness, fumbling hands, or severe cold exposure can indicate hypothermia, a medical emergency. Contact local emergency services. Move the person to shelter, handle gently, remove wet clothing if possible, dry them, and insulate them. Warm the centre of the body with dry layers or gentle warmth. Do not give drinks to someone unconscious or unable to swallow safely; do not rub the limbs or use direct intense heat. Keep monitoring breathing.",
+      "source": "CDC · Recognizing Hypothermia",
+      "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/recognizing-hypothermia.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; emergency contact details vary by location",
+      "risk": "emergency",
+      "topicId": "hypothermia",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "stroke",
+      "title": "Possible stroke: act FAST",
+      "terms": [
+        "stroke",
+        "face drooping",
+        "drooping",
+        "arm weakness",
+        "slurred speech",
+        "speech is slurred",
+        "tia"
+      ],
+      "text": "Sudden facial droop, weakness or numbness in an arm, or slurred/confused speech may be a stroke. Contact local emergency services immediately and note when symptoms began. Do not wait to see if symptoms pass; transient symptoms can still need urgent assessment. Do not let the person drive themselves. Follow dispatcher instructions.",
+      "source": "NHS · Symptoms of a stroke",
+      "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; call the local emergency number, not a country-specific number from this reference",
+      "risk": "emergency",
+      "topicId": "stroke",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "seizure",
+      "title": "Seizure: protect from injury",
+      "terms": [
+        "seizure",
+        "convulsion",
+        "fit",
+        "epilepsy"
+      ],
+      "text": "During a seizure, clear nearby hazards, protect the person’s head if possible, and time the seizure. Do not restrain them and do not put anything in their mouth. After the convulsions stop, place them on their side when safe and check breathing. Contact local emergency services for a first seizure, a seizure lasting over 5 minutes, repeated seizures without recovery, serious injury, seizure in water, or breathing difficulty afterward. Follow any known care plan and dispatcher instructions.",
+      "source": "NHS · What to do if someone has a seizure",
+      "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow any clinician-provided seizure care plan",
+      "risk": "emergency",
+      "topicId": "seizure",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "ankle-fracture",
+      "title": "Possible fracture or serious ankle injury",
+      "terms": [
+        "sprain",
+        "twisted ankle",
+        "twisted an ankle",
+        "twists an ankle",
+        "ankle injury",
+        "swollen ankle",
+        "ankle after a fall",
+        "painful ankle",
+        "fracture",
+        "broken bone",
+        "deformed joint",
+        "cannot bear weight"
+      ],
+      "text": "Treat a muscle or bone injury as a possible fracture. Have the person rest without moving or straightening the injured part. For a closed injury, apply a cold pack wrapped in a thin, dry towel for no more than 20 minutes. Seek prompt medical assessment if a fracture is suspected or they cannot bear weight. If the injury is severe or the person cannot be moved safely, contact local emergency services. Keep checking breathing and responsiveness, and follow dispatcher instructions.",
+      "source": "American Red Cross · Muscle, Bone and Joint Injury; NHS · Broken ankle",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/muscle-bone-joint-injury",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; urgent-care and emergency service pathways vary locally",
+      "risk": "emergency",
+      "topicId": "ankle-fracture",
+      "additionalSources": [
+        "https://www.nhs.uk/conditions/broken-ankle/"
+      ],
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "adult-cpr-aed",
+      "topicId": "adult-cpr-aed",
+      "title": "Adult cardiac arrest: CPR and AED",
+      "terms": [
+        "CPR",
+        "cardiac arrest",
+        "unresponsive",
+        "gasping",
+        "AED",
+        "defibrillator",
+        "heart stopped"
+      ],
+      "text": "If an adult is unresponsive and is not breathing normally or is only gasping, treat this as cardiac arrest: call your local emergency number, send someone for an AED, and start chest compressions in the center of the chest at 100–120 compressions per minute and at least 2 inches (5 cm) deep for an average adult, allowing the chest to recoil fully. If trained and willing, use cycles of 30 compressions and 2 breaths; if not, give continuous chest compressions and follow the dispatcher. Use the AED as soon as it arrives: turn it on, attach pads to bare dry skin as shown, ensure nobody touches the person during analysis/shock, and resume CPR immediately when prompted. Continue until the person shows clear signs of life, trained help takes over, you cannot continue, or the scene becomes unsafe. Follow the AED and dispatcher instructions.",
+      "source": "American Red Cross · CPR Steps; AED Steps; AHA 2025 Adult BLS guideline",
+      "url": "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance; activate local emergency response",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/aed/using-an-aed/aed-steps",
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+      ],
+      "sourceEvidence": "Current American Red Cross CPR Steps and 2025 AHA Adult BLS recommendations support 100–120 compressions per minute and at least 2 inches (5 cm) depth for an average adult; allow full recoil.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "heart-attack",
+      "topicId": "heart-attack",
+      "title": "Possible heart attack",
+      "terms": [
+        "heart attack",
+        "chest pain",
+        "chest pressure",
+        "heart symptoms",
+        "jaw pain",
+        "arm pain",
+        "shortness of breath",
+        "aspirin"
+      ],
+      "text": "New or persistent chest pressure, squeezing, heaviness, or pain—especially with shortness of breath, sweating, nausea, faintness, or pain spreading to an arm, jaw, back, or stomach—may be a heart attack. Call your local emergency number immediately; do not wait to see if it passes. Stop activity, help the person rest in a comfortable position, stay with them, and keep checking responsiveness and breathing. Do not delay the emergency call to consider aspirin. Only help with aspirin if the person is awake, can understand simple instructions and chew or swallow safely, has no known aspirin allergy, and has not been told to avoid it; follow the dispatcher’s instructions. Advice and dose vary by jurisdiction and patient factors. If the person becomes unresponsive and is not breathing normally, begin CPR and use an AED if available.",
+      "source": "NHS · Heart attack; American Red Cross · Heart Attack",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK emergency escalation with US Red Cross aspirin safety cross-check; local number/dose must be localized",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/heart-attack"
+      ],
+      "sourceEvidence": "NHS directs immediate 999 and aspirin 300mg if available absent allergy; Red Cross requires awake, understanding, able to chew/swallow and allowed aspirin, with US dose options. Draft intentionally avoids instructing a universal aspirin dose.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "asthma-attack",
+      "topicId": "asthma-attack",
+      "title": "Asthma attack",
+      "terms": [
+        "asthma attack",
+        "wheezing",
+        "reliever inhaler",
+        "rescue inhaler",
+        "breathing attack",
+        "spacer"
+      ],
+      "text": "Help the person sit upright, stay calm, and use their own prescribed quick-relief inhaler according to their written asthma action plan or device instructions; help with their spacer if available. Call local emergency services if breathing is severe or worsening, they cannot speak normally, their reliever is unavailable, or it is not helping. Stay with them, monitor breathing and responsiveness, and follow dispatcher instructions. Do not give someone else’s prescription medicine or guess a dose; inhaler regimens differ.",
+      "source": "American Red Cross · Asthma Attack; NHS · Asthma",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/asthma-attack",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General first-aid steps; NHS specific inhaler dosing is UK-specific and intentionally excluded",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.nhs.uk/conditions/asthma/"
+      ],
+      "sourceEvidence": "Red Cross says assist with prescribed quick-relief medication, upright positioning and emergency action for critical symptoms; NHS has distinct blue inhaler and AIR/MART dosing, which is not universal.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "shock",
+      "topicId": "shock",
+      "title": "Possible shock after injury or illness",
+      "terms": [
+        "shock",
+        "pale clammy",
+        "rapid weak pulse",
+        "cold sweaty skin",
+        "circulatory shock"
+      ],
+      "text": "Shock is life-threatening. Warning signs can include pale, gray, cool or clammy skin, rapid weak heartbeat, rapid breathing, confusion or reduced responsiveness, nausea, and marked thirst. Call local emergency services. If possible, address the cause within your training, such as applying pressure to severe external bleeding. Help the person lie down if that is comfortable and safe; do not raise legs if there may be injury or it worsens breathing. Keep them comfortably warm, give nothing to eat or drink, and monitor breathing and responsiveness until help arrives.",
+      "source": "American Red Cross · Shock",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/shock",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross first-aid guidance; local EMS details vary",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "Red Cross describes signs, immediate medical attention, treating cause, no food/drink, warmth, and elevation only absent trauma and if tolerated. Draft avoids routine leg elevation because injury and breathing context matter.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "fainting",
+      "topicId": "fainting",
+      "title": "Fainting or near-fainting",
+      "terms": [
+        "faint",
+        "fainted",
+        "passed out",
+        "blackout",
+        "near fainting",
+        "syncope"
+      ],
+      "text": "If someone faints, check responsiveness and breathing. If they are breathing normally and have no suspected injury, lay them flat and raise their legs; if pregnant, especially later in pregnancy, place them on their side. If they do not wake promptly, are not fully recovering, have trouble speaking or moving, chest pain, an irregular/pounding heartbeat, a seizure, serious injury, or faint during exercise or while lying down, call local emergency services. If they are unresponsive but breathing, protect the airway and monitor; if not breathing normally, start CPR and use an AED if available. Anyone who faints should receive medical assessment to identify the cause.",
+      "source": "NHS · Fainting",
+      "url": "https://www.nhs.uk/symptoms/fainting/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK source; emergency number should be localized",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "NHS states positioning, breathing check, pregnancy side positioning, and urgent red flags including failure to wake within one minute and exercise/lying-down faint.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "head-injury",
+      "topicId": "head-injury",
+      "title": "Head injury: red flags and monitoring",
+      "terms": [
+        "head injury",
+        "hit head",
+        "concussion",
+        "knocked out",
+        "vomiting after head injury",
+        "brain injury"
+      ],
+      "text": "After a head injury, call local emergency services for loss of consciousness without waking, inability to stay awake, seizure, new weakness or numbness, problems with walking/speech/vision/balance, clear fluid or blood from ears or nose, a dent or object in the head, high-speed impact, or other severe symptoms. Keep the person still and avoid moving the head or neck if spinal injury is possible, unless movement is needed for immediate safety, CPR, or airway care. Monitor breathing and responsiveness. Seek urgent medical advice after vomiting, dizziness, or use of blood-thinning medicine. For a minor injury assessed as safe for home care, an adult should stay with the person for 24 hours and watch for worsening symptoms.",
+      "source": "NHS · Head injury and concussion; American Red Cross · Head, Neck, and Spinal Injury",
+      "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS triage thresholds; local emergency pathway varies",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/head-neck-spinal-injury"
+      ],
+      "sourceEvidence": "NHS enumerates 999/111 red flags and 24-hour adult supervision for minor injury. Red Cross says minimize movement and treat serious mechanism/signs as emergency.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "chemical-eye-splash",
+      "topicId": "chemical-eye-splash",
+      "title": "Chemical splash in the eye",
+      "terms": [
+        "chemical in eye",
+        "eye splash",
+        "bleach in eye",
+        "cleaner in eye",
+        "eye chemical burn",
+        "irrigate eye"
+      ],
+      "text": "Start flushing a chemical from the eye immediately with plenty of clean, cool or lukewarm water using a gentle flow; hold the eyelids open and keep rinsing for at least 20 minutes. Do not rub the eye. Call local emergency services or obtain urgent emergency eye care for a strong chemical, pain, or any vision change, and continue rinsing while help is arranged. Keep the product container or label for clinicians. Do not rinse a visibly cut or penetrated eyeball; protect it and seek emergency care.",
+      "source": "NHS · Eye injuries; American Red Cross · Eye Injury",
+      "url": "https://www.nhs.uk/conditions/eye-injuries/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS and US Red Cross agree immediate flushing; NHS specifies minimum 20 minutes",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/eye-injury"
+      ],
+      "sourceEvidence": "NHS says strong chemical requires A&E/999, continuous rinse, clean water and at least 20 min; Red Cross says flush until EMS begins care and affected eye lower than other eye.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "nosebleed",
+      "topicId": "nosebleed",
+      "title": "Nosebleed",
+      "terms": [
+        "nosebleed",
+        "nose bleeding",
+        "bleeding nose",
+        "epistaxis"
+      ],
+      "text": "Sit upright, lean forward, and breathe through the mouth. Pinch the soft part of the nose just above the nostrils continuously for 10 to 15 minutes; do not tilt the head back or release pressure repeatedly to check. Spit out blood rather than swallowing it. Seek emergency care if bleeding is heavy, follows a head injury, causes weakness/dizziness or breathing difficulty, or has not stopped after 10 to 15 minutes of firm pressure. People taking blood-thinning medicine or with a clotting disorder should seek medical advice if bleeding persists.",
+      "source": "NHS · Nosebleed",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; urgent service numbers must be localized",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "NHS specifies forward lean, pressure on nose 10–15 minutes, and urgent criteria including persistence, heavy bleeding, trauma, dizziness, breathing difficulty and anticoagulants/clotting issues.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "drowning",
+      "topicId": "drowning",
+      "title": "Drowning: safe rescue and resuscitation",
+      "terms": [
+        "drowning",
+        "near drowning",
+        "submersion",
+        "pulled from water",
+        "water rescue",
+        "drowned"
+      ],
+      "text": "Do not enter water or attempt a rescue that puts you in danger; alert a lifeguard and use a reach-or-throw aid if available. Once the person is safely out of the water, call local emergency services. If they are unresponsive and not breathing normally, begin CPR; if trained and willing, include rescue breaths because drowning is an oxygen-deprivation emergency. If you cannot give breaths, give chest compressions rather than doing nothing. Use an AED as soon as available after moving the person out of water and drying the chest; follow its prompts. Continue until help takes over or the person shows clear signs of life.",
+      "source": "American Red Cross · Water Safety; Red Cross Guidelines Database · Drowning Process Resuscitation",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross/ILCOR summaries; local rescue and emergency details vary",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://guidelines.redcross.org/guidelines-database/drowning-process-resuscitation/",
+        "https://www.cdc.gov/drowning/prevention/index.html"
+      ],
+      "sourceEvidence": "Red Cross chain emphasizes safe rescue, EMS, rescue breathing/CPR and AED. Guidelines advise breaths first after drowning arrest, then 30:2; compression-only remains alternative if unable/unwilling.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "electrical-injury",
+      "topicId": "electrical-injury",
+      "title": "Electrical shock: protect rescuer first",
+      "terms": [
+        "electric shock",
+        "electrocution",
+        "electrical injury",
+        "power line",
+        "electric burn",
+        "shocked"
+      ],
+      "text": "Do not touch a person who may still be connected to an electrical source. Keep away from downed power lines and high-voltage equipment; do not approach to move them. Call local emergency services. If it is clearly safe, switch off power at the source; only trained responders should use specialized rescue methods. Once the current is confirmed stopped and the scene is safe, check responsiveness and normal breathing. Start CPR and use an AED if needed and available. Electrical injury can cause hidden burns or heart problems, so arrange urgent medical assessment even if the person initially seems well.",
+      "source": "CDC · Electrical hazards first aid; NHS Wales · First aid",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "CDC US; local emergency number and utility protocols vary",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/"
+      ],
+      "sourceEvidence": "CDC instructs look first/don’t touch, call, turn off source if possible, use a nonconducting object only if necessary, then check breathing and CPR. Draft adds explicit high-voltage exclusion and assessment need; verify wording in medical review.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "frostbite",
+      "topicId": "frostbite",
+      "title": "Frostbite first aid",
+      "terms": [
+        "frostbite",
+        "frozen fingers",
+        "frozen toes",
+        "cold injury",
+        "numb white skin",
+        "frozen skin"
+      ],
+      "text": "Move to shelter and seek medical help; frostbite can coexist with hypothermia. Remove wet or constricting items gently, cover the person warmly, and protect the frozen area. Do not rub it, use a fire/radiator/hot water bottle, or break blisters. If the area can be kept from refreezing, warm it in clean water at about 37–40°C, then dry and loosely cover it. If refreezing is possible or safe controlled warming is unavailable, protect it and get urgent medical advice rather than thawing and risking refreezing. Call emergency services for hard frozen skin, swelling/loss of feeling, blisters, or hypothermia signs.",
+      "source": "NHS · Frostbite; American Red Cross · Frostbite",
+      "url": "https://www.nhs.uk/conditions/frostbite/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS and US Red Cross; warming protocol depends on refreezing risk and available care",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/frostbite"
+      ],
+      "sourceEvidence": "NHS advises shelter, remove constricting items, warm (not hot) water, no rubbing/direct heat and emergency signs. Red Cross advises lukewarm water at ~37–40°C, avoid refreezing, and do not thaw if refreezing risk.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "hypoglycemia",
+      "topicId": "hypoglycemia",
+      "title": "Suspected low blood sugar",
+      "terms": [
+        "hypoglycemia",
+        "hypoglycaemia",
+        "low blood sugar",
+        "diabetic hypo",
+        "shaky diabetic",
+        "glucose tablets",
+        "low blood glucose",
+        "blood glucose low",
+        "blood sugar low",
+        "diabetic hypoglycemia"
+      ],
+      "text": "A person with diabetes who is shaky, sweaty, confused, weak, or behaving unusually may have low blood sugar. If fully awake and able to swallow safely, help them follow their own hypo plan with a fast-acting sugary drink/tablet/gel, then recheck blood glucose after 10–15 minutes if a meter is available; if still low, repeat according to their plan or local clinical guidance. If they are drowsy, having a seizure, or unconscious, give nothing by mouth; call local emergency services, place them on their side if breathing normally, and monitor breathing. Use prescribed glucagon only if available and you are trained or instructed to do so. Stay with them until fully recovered.",
+      "source": "NHS · Low blood sugar (hypoglycaemia); American Red Cross · Diabetic Emergencies",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS and US Red Cross; amounts and timing differ by plan/guidance",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/diabetic-emergencies"
+      ],
+      "sourceEvidence": "NHS specifies fast sugar and recheck after 10–15 min; no oral intake when unconscious, recovery position, glucagon only if know how, and 999 in stated severe cases.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "hyperglycemia-dka",
+      "topicId": "hyperglycemia-dka",
+      "title": "High blood sugar and possible diabetic ketoacidosis",
+      "terms": [
+        "hyperglycemia",
+        "hyperglycaemia",
+        "high blood sugar",
+        "DKA",
+        "ketoacidosis",
+        "fruity breath",
+        "diabetes vomiting"
+      ],
+      "text": "High blood sugar with vomiting or abdominal pain, deep/rapid breathing, fruity-smelling breath, drowsiness, confusion, or high ketones may indicate diabetic ketoacidosis, a life-threatening emergency. Call local emergency services or go to emergency care now; do not wait for symptoms to pass. If the person has diabetes, help them follow their existing sick-day/emergency plan and check glucose or ketones only if this does not delay care. Do not advise extra insulin, medication changes, or stopping prescribed medicines without their clinician’s plan. Do not give drinks if they are drowsy or cannot swallow safely.",
+      "source": "NHS · High blood sugar (hyperglycaemia)",
+      "url": "https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; emergency numbers and care plans vary",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "NHS lists nausea/vomiting/stomach pain, faster breathing/heartbeat, drowsiness, fruity breath, confusion and high ketones as 999/A&E signs and warns not to change medication unless advised.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "soft-tissue-injury",
+      "topicId": "soft-tissue-injury",
+      "title": "Minor sprain or strain: early care and red flags",
+      "terms": [
+        "sprain",
+        "strain",
+        "soft tissue injury",
+        "twisted ankle",
+        "pulled muscle",
+        "swelling"
+      ],
+      "text": "For a likely minor sprain or strain, protect the area and stop aggravating activity. For the first 2–3 days, use PRICE: protection, relative rest, a wrapped ice pack for up to 20 minutes every 2–3 hours, comfortable compression, and elevation. Never put ice directly on skin or wrap so tightly that fingers/toes become numb, blue, cold, or more painful. Avoid heat, alcohol, and massage initially. Seek urgent assessment for deformity, a crack at injury, numbness/tingling, cold/blue skin, severe or worsening pain/swelling, or inability to bear weight; it may be a fracture. Begin gentle movement as pain allows and seek advice if not improving.",
+      "source": "NHS · Sprains and strains",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; urgent-care route varies",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.cuh.nhs.uk/patient-information/management-of-acute-injuries-sprains-and-strains-price-guidelines/"
+      ],
+      "sourceEvidence": "NHS supports 5-step PRICE for 2–3 days, wrapped ice up to 20 min every 2–3 h, avoidance of heat/alcohol/massage, and red flags for fracture.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "minor-wound-infection-tetanus",
+      "topicId": "minor-wound-infection-tetanus",
+      "title": "Minor cuts, infection signs, and tetanus follow-up",
+      "terms": [
+        "cut",
+        "scrape",
+        "graze",
+        "small wound",
+        "wound infection",
+        "tetanus shot",
+        "dirty wound",
+        "puncture wound"
+      ],
+      "text": "For a small cut or graze, wash your hands, rinse the wound with clean tap or bottled water, gently dry around it, and cover it with a clean dressing. If bleeding is heavy or will not stop, apply firm pressure and get emergency care; do not remove an embedded object. Seek medical advice for a deep/puncture or dirty wound, bite, wound that remains contaminated, or increasing redness, warmth, swelling, pain, pus, fever, or feeling unwell. Ask a clinician or vaccine service whether tetanus protection is due, especially after a dirty or major wound or if vaccination history is incomplete or unknown; vaccine schedules depend on jurisdiction and history. Do not self-prescribe antibiotics to prevent tetanus.",
+      "source": "NHS · Cuts and grazes; CDC · Clinical Guidance for Wound Management to Prevent Tetanus",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "NHS wound care; CDC tetanus thresholds apply to US schedule and must not be generalized",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html"
+      ],
+      "sourceEvidence": "NHS provides wound cleaning, dressing, bleeding and urgent red flags. CDC classifies puncture/soil/saliva/burn/crush/frostbite as dirty/major and says vaccination/TIG decisions use wound plus vaccination history; antibiotics do not prevent tetanus.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "dental-injury",
+      "topicId": "dental-injury",
+      "title": "Knocked-out permanent tooth",
+      "terms": [
+        "knocked out tooth",
+        "tooth knocked out",
+        "lost tooth after hit",
+        "dental trauma",
+        "baby tooth knocked out"
+      ],
+      "text": "A knocked-out permanent tooth needs urgent dental care. Pick it up by the white crown, not the root; if dirty, rinse gently with milk, saline, or saliva. If it is clearly a permanent adult tooth and can be placed back easily, reinsert it and have the person bite gently on clean cloth to hold it. Never reinsert a baby tooth. If it cannot be replaced, keep it moist in milk or saliva and go to an emergency dentist as soon as possible. Control mouth bleeding with clean gauze or cloth. If there is major facial injury, uncontrolled bleeding, loss of consciousness, or breathing difficulty, call local emergency services first.",
+      "source": "NHS · Knocked-out tooth",
+      "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; dentist access pathways vary",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/"
+      ],
+      "sourceEvidence": "NHS explicitly distinguishes permanent from baby teeth, crown/root handling, gentle rinse, reinsertion only if easy, milk/saliva storage, and rapid emergency dental review.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "nonchemical-eye-injury",
+      "topicId": "nonchemical-eye-injury",
+      "title": "Dust or object in eye; blunt or penetrating eye injury",
+      "terms": [
+        "dust in eye",
+        "something in eye",
+        "foreign body eye",
+        "eye hit",
+        "eye injury",
+        "object stuck in eye",
+        "eye puncture"
+      ],
+      "text": "For loose dust or grit, do not rub the eye; gently rinse with clean, not hot water. Get urgent medical care for severe pain, vision change, high-speed impact, or an object embedded or piercing the eye. Do not press on or try to remove an embedded object; protect the eye without pressure and seek emergency care. If the injury is a chemical splash, begin continuous irrigation immediately and use the separate chemical-eye first-aid steps. Seek medical advice if an eye injury is not improving within a day or you are unsure, especially for a child.",
+      "source": "NHS · Eye injuries; Moorfields Eye Hospital · Emergency conditions",
+      "url": "https://www.nhs.uk/conditions/eye-injuries/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; urgent pathways depend on location",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.moorfields.nhs.uk/ae/emergency-conditions"
+      ],
+      "sourceEvidence": "NHS recommends rinse for loose matter, no rubbing/removal of penetrating object, and emergency care for high-speed/penetrating injury, vision changes or severe pain.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "animal-bite",
+      "topicId": "animal-bite",
+      "title": "Human or nonvenomous animal bite or scratch",
+      "terms": [
+        "dog bite",
+        "cat bite",
+        "human bite",
+        "animal scratch",
+        "wild animal bite",
+        "rabies exposure",
+        "bite wound"
+      ],
+      "text": "If a bite or scratch breaks skin, move to safety and wash it promptly and thoroughly with soap and running water; for possible rabies exposure, CDC advises washing for 15 minutes. Apply firm pressure with a clean cloth if bleeding heavily, then cover with a clean dressing. Get prompt medical advice for any animal or human bite, particularly a deep wound, bite to the hand, face, head or foot, a wild/stray animal, or a wound that is red, hot, increasingly painful, swollen, draining, or accompanied by fever. A clinician must assess infection, tetanus, and region-specific rabies risk; do not wait for rabies symptoms. Call emergency services for uncontrolled bleeding or severe injury.",
+      "source": "NHS · Animal and human bites; CDC · Rabies Prevention and Control",
+      "url": "https://www.nhs.uk/conditions/animal-and-human-bites/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS triage and US CDC rabies/tetanus; rabies risk and care availability vary by country",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.cdc.gov/rabies/when-to-seek-care/",
+        "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html"
+      ],
+      "sourceEvidence": "NHS calls for soap/water cleaning, bleeding control and assessment for infection/tetanus/rabies; CDC says wash potential rabies wounds 15 minutes and seek immediate professional/public health risk assessment.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "insect-bite-sting",
+      "topicId": "insect-bite-sting",
+      "title": "Insect bite or sting: local reaction and allergy red flags",
+      "terms": [
+        "bee sting",
+        "wasp sting",
+        "insect bite",
+        "mosquito bite",
+        "tick bite",
+        "sting swelling",
+        "allergic reaction sting"
+      ],
+      "text": "For a mild local bite or sting, for a bee or wasp stinger, scrape it sideways without squeezing it; remove a tick with fine-tipped tweezers held close to the skin, pulling slowly upward. Wash the area, avoid scratching, and use a wrapped cold pack briefly for swelling. Follow medicine labels or ask a pharmacist before using symptom-relief medicines. Seek medical advice if the bite becomes hot, increasingly red or painful, drains pus, or the person develops fever; get urgent advice for a sting in the mouth/throat or near an eye, multiple stings, dizziness, or prior severe allergy. Sudden swelling of lips, tongue or throat, breathing or swallowing difficulty, collapse, or confusion may be anaphylaxis: call local emergency services and help use the person’s prescribed adrenaline auto-injector according to their plan.",
+      "source": "NHS · Insect bites and stings; NHS · Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; insect species and local disease risks vary geographically",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.nhs.uk/conditions/anaphylaxis/",
+        "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+      ],
+      "sourceEvidence": "NHS differentiates routine local symptom care, urgent red flags, and 999 systemic allergy signs; prescription auto-injector should follow the person's plan.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "chemical-skin-exposure",
+      "topicId": "chemical-skin-exposure",
+      "title": "Chemical on skin or chemical burn",
+      "terms": [
+        "chemical burn skin",
+        "acid on skin",
+        "bleach spill on skin",
+        "chemical on clothes",
+        "powder chemical skin",
+        "industrial chemical spill"
+      ],
+      "text": "Protect yourself first and call local emergency services for a chemical burn or hazardous exposure. If safe, wear suitable gloves, carefully remove contaminated clothing and jewellery, and brush dry powder off the skin before adding water. Then flush the affected skin with copious cool or lukewarm running water while help is arranged; NHS guidance says about one hour for acid/chemical burns. Do not apply creams or another chemical to neutralize it. Keep the product container or safety label for responders. Follow poison-control/emergency-service advice because some products have substance-specific instructions.",
+      "source": "NHS · Acid and chemical burns",
+      "url": "https://www.nhs.uk/conditions/acid-and-chemical-burns/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS; chemical-specific decontamination must follow local poison/emergency guidance",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.poison.org/need-immediate-assistance"
+      ],
+      "sourceEvidence": "NHS directs 999, responder gloves if possible, contaminated clothing removal, brushing dry chemicals from skin, copious cool/lukewarm water for about an hour, and no creams/chemicals.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "internal-bleeding",
+      "topicId": "internal-bleeding",
+      "title": "Suspected life-threatening internal bleeding",
+      "terms": [
+        "internal bleeding",
+        "hidden bleeding",
+        "blunt trauma",
+        "car crash injury",
+        "blood in vomit",
+        "blood in urine",
+        "shock after injury"
+      ],
+      "text": "After major blunt, crushing, or penetrating trauma, internal bleeding may be life-threatening even when there is no obvious external wound, and signs can appear later. Call local emergency services for significant trauma, blood in vomit/cough/urine, a tender swollen abdomen or chest, extensive bruising, or signs of shock such as pale cool clammy skin, rapid weak pulse, rapid breathing, confusion, or faintness. Keep the person still and comfortably warm; do not give food or drink. If head, neck, or back injury is possible, leave them in the position found unless movement is necessary for immediate safety, CPR, or bleeding control. Monitor breathing and responsiveness until help arrives.",
+      "source": "American Red Cross · Bleeding, Life-Threatening Internal",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-internal",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross; emergency contact details vary by location",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "Red Cross identifies blunt/penetrating causes, blood in cough/vomit/urine, tender/swollen/ridged areas, bruising and shock; says suspect internal bleeding as life threatening, call EMS, no food/drink, and symptoms may be delayed.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "chest-injury",
+      "topicId": "chest-injury",
+      "title": "Serious chest injury",
+      "terms": [
+        "chest injury",
+        "rib injury",
+        "puncture chest",
+        "sucking chest wound",
+        "chest trauma",
+        "hit in chest",
+        "broken rib trauma"
+      ],
+      "text": "Call local emergency services for chest trauma with trouble breathing, severe pain, deformity, unusual movement of one side of the chest, coughing blood, an open wound, or signs of shock. Significant blunt or penetrating chest trauma can cause internal bleeding even without an obvious wound. Do not remove an embedded object or press on a wound that appears to draw air; follow dispatcher instructions. Let a responsive person rest in the position that makes breathing easiest. If head, neck, or back injury is possible, avoid moving them unless needed for safety, CPR, or bleeding control. Keep checking breathing and responsiveness.",
+      "source": "American Red Cross · Chest Injury",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/chest-injury",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross; local EMS details vary",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "Red Cross lists breathing difficulty, fast heart rate, discoloration, severe pain/bruising, chest wall deformity/asymmetry, blood with cough, sucking wound and shock as emergency signs; says internal bleeding likely after significant trauma.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "abdominal-injury",
+      "topicId": "abdominal-injury",
+      "title": "Serious abdominal injury",
+      "terms": [
+        "abdominal injury",
+        "stomach trauma",
+        "blow to stomach",
+        "impaled abdomen",
+        "organs sticking out",
+        "abdominal bleeding"
+      ],
+      "text": "Call local emergency services for severe abdominal pain after trauma, an open wound, an impaled object, protruding organs, severe bleeding, a rigid/swollen/tender abdomen, bruising, vomiting blood, or signs of shock. Blunt trauma can cause internal bleeding without an obvious wound. Keep the person still, comfortably warm, and monitor breathing and responsiveness; do not give food or drink and do not remove an impaled object. If organs protrude, do not push them back or apply direct pressure; loosely cover them with a dressing moistened with clean warm water or saline, then loosely cover that if suitable material is available. Follow dispatcher instructions. Avoid unnecessary movement if spinal injury is possible.",
+      "source": "American Red Cross · Abdominal Injury",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/abdominal-injury",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross; local EMS details vary",
+      "risk": "emergency",
+      "additionalSources": [],
+      "sourceEvidence": "American Red Cross abdominal-injury guidance directs no pressure/no replacement of protruding organs and a loose dressing moistened with clean warm tap water or saline; this wording remains pending clinical review.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "heat-exhaustion",
+      "topicId": "heat-exhaustion",
+      "title": "Heat exhaustion: cool and monitor",
+      "terms": [
+        "heat exhaustion",
+        "heat cramps",
+        "overheated sweating",
+        "heat illness nausea",
+        "weak from heat",
+        "dizzy in heat"
+      ],
+      "text": "Move the person to shade or a cooler ventilated place, loosen excess clothing, apply cool wet cloths or water to the skin, and fan them. Let them rest. If fully alert and able to swallow without vomiting, offer small sips of cool water or an appropriate rehydration drink. Call local emergency services if they faint, cannot stand, vomit, become confused or less responsive, cannot drink, or do not improve; stop oral fluids if vomiting or alertness changes. Continue cooling and monitor breathing and responsiveness. Confusion, seizure, or collapse in heat may be heat stroke: treat as an emergency and cool while help is coming.",
+      "source": "American Red Cross · Heat Exhaustion; CDC/NIOSH · Heat-related Illnesses",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross/CDC; emergency details vary",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+      ],
+      "sourceEvidence": "Red Cross directs cooler environment, loosen clothing, cool wet cloths/spray/fan, oral fluid only if responsive and able to swallow, and emergency call for no improvement, inability to drink, vomiting or altered responsiveness.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "dehydration",
+      "topicId": "dehydration",
+      "title": "Possible dehydration",
+      "terms": [
+        "dehydration",
+        "not urinating",
+        "dark urine",
+        "vomiting diarrhea fluids",
+        "dehydrated child",
+        "dry mouth"
+      ],
+      "text": "Thirst, dry mouth, dark urine, tiredness, or dizziness can suggest dehydration. If the person is alert and can swallow, offer small, frequent sips of safe drinking water or oral rehydration solution; children and infants need especially small frequent amounts and close observation. Seek medical advice promptly if vomiting/diarrhea persists, fluids cannot be kept down, urination is very reduced, there is blood or black stool, severe abdominal pain, or a child is unusually sleepy, has no tears, or has a sunken appearance. Call emergency services for confusion, fainting, signs of shock, or inability to swallow safely. Do not force oral fluids in a drowsy or unconscious person.",
+      "source": "American Red Cross · Dehydration; NHS · Dehydration",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/dehydration",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross/UK NHS; pediatric thresholds and services vary",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.nhs.uk/conditions/dehydration/"
+      ],
+      "sourceEvidence": "Red Cross lists dry mouth/thirst, dark urine, reduced urine, dizziness, inability to keep fluids, child/infant signs and emergency findings; recommends small frequent fluids if safe.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "pediatric-fever",
+      "topicId": "pediatric-fever",
+      "title": "Fever in a baby or young child",
+      "terms": [
+        "baby fever",
+        "child fever",
+        "infant temperature",
+        "38C baby",
+        "high temperature child",
+        "febrile seizure"
+      ],
+      "text": "A temperature of 38°C or higher in a baby under 3 months needs urgent medical assessment; for a 3–6 month old, 39°C or higher also needs urgent assessment. These thresholds are from UK NHS guidance and may differ elsewhere. Call emergency services for difficulty breathing, a seizure, a non-fading rash, blue/grey/mottled or cold clammy skin, unusual difficulty waking, or a baby/child who seems seriously unwell. Keep the child comfortably dressed, offer usual fluids or feeds if awake and swallowing, and monitor them. Do not use adult medicine doses, give aspirin to a child, or alternate fever medicines unless a clinician advises it; use local pediatric advice for medication questions.",
+      "source": "NHS · High temperature (fever) in children; NHS · Urgent help for babies and children under 5",
+      "url": "https://www.nhs.uk/symptoms/fever-in-children/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "UK NHS thresholds and 111/999; other jurisdictions differ",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+      ],
+      "sourceEvidence": "NHS specifies under 3 months ≥38°C and 3–6 months ≥39°C urgent advice; emergency red flags include breathing difficulty, non-blanching rash, abnormal skin color/clamminess, seizure, and inability to wake.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "opioid-overdose",
+      "topicId": "opioid-overdose",
+      "title": "Suspected opioid overdose",
+      "terms": [
+        "opioid overdose",
+        "overdose not waking",
+        "slow breathing drugs",
+        "fentanyl overdose",
+        "naloxone",
+        "Narcan"
+      ],
+      "text": "If someone cannot be woken, is breathing slowly/shallowly, or makes choking/gurgling sounds, treat it as a life-threatening overdose. Check scene safety and avoid contact with unknown powders or drug residues. Call local emergency services. Give naloxone if available, following the product instructions; do not delay rescue breathing or CPR while waiting for it to work. If the person is breathing but not fully awake, place them on their side when safe and monitor breathing. If they are not breathing normally, start CPR and use an AED if available. Naloxone may wear off or need repeating; stay with the person and follow dispatcher directions even if they wake.",
+      "source": "CDC · What to Do If You Think Someone Is Overdosing; American Red Cross · Opioid Overdose; CDC/NIOSH responder guidance",
+      "url": "https://www.cdc.gov/stop-overdose/response/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "CDC US/Red Cross; naloxone access and emergency number vary by location",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/opioid-overdose",
+        "https://www.cdc.gov/niosh/substance-use/fentanyl-emergency-responders/operating-procedures.html"
+      ],
+      "sourceEvidence": "CDC directs naloxone if available, call 911, keep awake/breathing, side position and stay. Red Cross says CPR/AED for arrest and naloxone must not delay CPR; NIOSH cautions avoid drug contact and stresses emergency care even after improvement.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "unresponsive-breathing",
+      "topicId": "unresponsive-breathing",
+      "title": "Unresponsive but breathing normally",
+      "terms": [
+        "unresponsive but breathing",
+        "unconscious breathing",
+        "recovery position",
+        "not waking but breathing",
+        "breathing casualty"
+      ],
+      "text": "Check responsiveness and normal breathing for no more than about 10 seconds, and call local emergency services for an unresponsive person. If they are breathing normally and there is no suspected head, neck, or back injury, place them on their side in a recovery position to help keep the airway clear, then keep checking breathing and responsiveness. If spinal injury is possible, leave them in the position found unless movement is necessary for immediate safety, CPR, or bleeding control; follow dispatcher instructions. If breathing becomes absent, abnormal, or only gasping, start CPR and use an AED if available.",
+      "source": "American Red Cross · Unresponsive & Breathing Person; Red Cross First Aid Steps",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/unresponsive-and-breathing-person",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross; local emergency number varies",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps"
+      ],
+      "sourceEvidence": "Red Cross says responsiveness check ≤10 sec, immediate EMS for unresponsive person, recovery position, but leave in found position with suspected spine injury unless safety/CPR/bleeding requires movement; CPR/AED if no normal breathing/gasping.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    }
+  ],
+  "clinicalReviewStatus": "unreviewed_demo",
+  "clinicalReviewNotice": "Demo educational content only; not clinically reviewed."
+}

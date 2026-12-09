@@ -1,0 +1,8 @@
+<resources>
+    <style name="ArkSplashTheme" parent="ArkTheme">
+        <item name="android:windowSplashScreenBackground">@color/ark_splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ark_splash_icon</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/ark_brand</item>
+        <item name="android:windowSplashScreenAnimationDuration">500</item>
+    </style>
+</resources>

@@ -1,0 +1,222 @@
+{
+  "id": "ark.first_aid.en",
+  "version": 7,
+  "encoding": "UTF-8",
+  "scope": "General first-aid orientation. Not a substitute for emergency services or professional training.",
+  "passages": [
+    {
+      "id": "scene-safety",
+      "title": "First aid: check safety and get help",
+      "terms": [
+        "first aid",
+        "unresponsive",
+        "not breathing",
+        "gasping",
+        "scene safety"
+      ],
+      "text": "First check that the scene is safe for you and the injured person. If the person is unresponsive, is not breathing normally or is only gasping, has life-threatening bleeding, or has another immediate life threat, contact local emergency services now. Follow the emergency dispatcher’s instructions. Give care only within your training and keep checking the person.",
+      "source": "American Red Cross · First Aid Steps",
+      "url": "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; emergency contact details vary by location",
+      "risk": "emergency",
+      "topicId": "scene-safety",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "severe-bleeding",
+      "title": "Life-threatening external bleeding",
+      "terms": [
+        "bleeding",
+        "blood",
+        "wound",
+        "tourniquet",
+        "bleed"
+      ],
+      "text": "For life-threatening external bleeding, call local emergency services. Apply firm, continuous direct pressure to the wound with gauze or a clean cloth. Do not remove an embedded object; press around it. A tourniquet for life-threatening bleeding from an arm or leg, or packing a suitable wound, should be used only if available and you are trained, following its instructions. Keep pressure on until help takes over.",
+      "source": "American Red Cross · Life-Threatening External Bleeding",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; seek local emergency care",
+      "risk": "emergency",
+      "topicId": "severe-bleeding",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "adult-child-choking",
+      "title": "Severe choking: adult or child",
+      "terms": [
+        "choking",
+        "choke",
+        "cannot speak or breathe",
+        "cannot breathe effectively",
+        "airway",
+        "thrust",
+        "back blows"
+      ],
+      "text": "If an adult or child cannot cough, speak, or breathe effectively, treat it as severe choking and contact local emergency services. Current Red Cross guidance uses cycles of 5 back blows followed by 5 abdominal thrusts; pregnancy or a body size that prevents abdominal thrusts calls for chest thrusts instead. If the person becomes unresponsive, begin CPR if trained and follow dispatcher instructions. Do not do a blind finger sweep. Guidance differs for infants.",
+      "source": "American Red Cross · Adult and Child Choking",
+      "url": "https://www.redcross.org/take-a-class/learn-fa-adult-child-choking.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Technique guidance varies by training authority; infants require different steps",
+      "risk": "emergency",
+      "topicId": "adult-child-choking",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "infant-choking",
+      "title": "Severe choking: infant under one year",
+      "terms": [
+        "infant choking",
+        "baby choking",
+        "choking baby"
+      ],
+      "text": "For a responsive infant with severe choking, contact local emergency services and follow your current certified first-aid training. American Red Cross guidance uses 5 back blows alternating with 5 chest thrusts for infants; do not use abdominal thrusts. If the infant becomes unresponsive, start infant CPR if trained, call for emergency help, and follow dispatcher instructions. Do not do a blind finger sweep.",
+      "source": "American Red Cross · Infant Choking",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Technique guidance varies by training authority",
+      "risk": "emergency",
+      "topicId": "infant-choking",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "burns",
+      "title": "Thermal burns: immediate first aid",
+      "terms": [
+        "burn",
+        "burns",
+        "scald",
+        "hot water",
+        "hot liquid",
+        "hot oil",
+        "steam",
+        "steam burn",
+        "thermal burn"
+      ],
+      "text": "Stop the burning process and move away from the heat if safe. Cool a thermal burn with clean, cool running water; do not use ice, butter, oil, or toothpaste. Remove jewellery and loose clothing near the burn, but do not pull away anything stuck to skin. Cover loosely with a clean non-fluffy dressing. Get urgent medical help for deep or large burns, burns to the face, hands, feet, genitals or major joints, chemical or electrical burns, or breathing difficulty. Do not delay emergency care to cool a severe burn.",
+      "source": "World Health Organization · Burns fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/burns/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; chemical burns need specific decontamination advice",
+      "risk": "emergency",
+      "topicId": "burns",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "anaphylaxis",
+      "title": "Possible anaphylaxis",
+      "terms": [
+        "anaphylaxis",
+        "allergic reaction",
+        "allergy",
+        "swollen tongue",
+        "swelling",
+        "breathing difficulty",
+        "trouble breathing",
+        "throat swelling",
+        "after eating",
+        "adrenaline",
+        "epinephrine"
+      ],
+      "text": "Sudden tongue or throat swelling, breathing difficulty, collapse, or rapidly worsening symptoms after possible allergen exposure may be anaphylaxis: contact local emergency services immediately. Help use the person’s prescribed adrenaline auto-injector according to its label/action plan. Help them lie flat with legs raised if tolerated; if breathing is difficult, allow them to sit with legs outstretched; if the person is pregnant, position them on their left side. Do not let them stand or walk. Follow dispatcher instructions; a second prescribed injector may be needed if symptoms persist, according to their plan.",
+      "source": "NHS · Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General first aid; follow the person’s prescribed action plan and local dispatcher",
+      "risk": "emergency",
+      "topicId": "anaphylaxis",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "stroke",
+      "title": "Possible stroke: act FAST",
+      "terms": [
+        "stroke",
+        "face drooping",
+        "drooping",
+        "arm weakness",
+        "slurred speech",
+        "speech is slurred",
+        "tia"
+      ],
+      "text": "Sudden facial droop, weakness or numbness in an arm, or slurred/confused speech may be a stroke. Contact local emergency services immediately and note when symptoms began. Do not wait to see if symptoms pass; transient symptoms can still need urgent assessment. Do not let the person drive themselves. Follow dispatcher instructions.",
+      "source": "NHS · Symptoms of a stroke",
+      "url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; call the local emergency number, not a country-specific number from this reference",
+      "risk": "emergency",
+      "topicId": "stroke",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "seizure",
+      "title": "Seizure: protect from injury",
+      "terms": [
+        "seizure",
+        "convulsion",
+        "fit",
+        "epilepsy"
+      ],
+      "text": "During a seizure, clear nearby hazards, protect the person’s head if possible, and time the seizure. Do not restrain them and do not put anything in their mouth. After the convulsions stop, place them on their side when safe and check breathing. Contact local emergency services for a first seizure, a seizure lasting over 5 minutes, repeated seizures without recovery, serious injury, seizure in water, or breathing difficulty afterward. Follow any known care plan and dispatcher instructions.",
+      "source": "NHS · What to do if someone has a seizure",
+      "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow any clinician-provided seizure care plan",
+      "risk": "emergency",
+      "topicId": "seizure",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "adult-cpr-aed",
+      "topicId": "adult-cpr-aed",
+      "title": "Adult cardiac arrest: CPR and AED",
+      "terms": [
+        "CPR",
+        "cardiac arrest",
+        "unresponsive",
+        "gasping",
+        "AED",
+        "defibrillator",
+        "heart stopped"
+      ],
+      "text": "If an adult is unresponsive and is not breathing normally or is only gasping, treat this as cardiac arrest: call your local emergency number, send someone for an AED, and start chest compressions in the center of the chest at 100–120 compressions per minute and at least 2 inches (5 cm) deep for an average adult, allowing the chest to recoil fully. If trained and willing, use cycles of 30 compressions and 2 breaths; if not, give continuous chest compressions and follow the dispatcher. Use the AED as soon as it arrives: turn it on, attach pads to bare dry skin as shown, ensure nobody touches the person during analysis/shock, and resume CPR immediately when prompted. Continue until the person shows clear signs of life, trained help takes over, you cannot continue, or the scene becomes unsafe. Follow the AED and dispatcher instructions.",
+      "source": "American Red Cross · CPR Steps; AED Steps; AHA 2025 Adult BLS guideline",
+      "url": "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance; activate local emergency response",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/aed/using-an-aed/aed-steps",
+        "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support/"
+      ],
+      "sourceEvidence": "Current American Red Cross CPR Steps and 2025 AHA Adult BLS recommendations support 100–120 compressions per minute and at least 2 inches (5 cm) depth for an average adult; allow full recoil.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    },
+    {
+      "id": "unresponsive-breathing",
+      "topicId": "unresponsive-breathing",
+      "title": "Unresponsive but breathing normally",
+      "terms": [
+        "unresponsive but breathing",
+        "unconscious breathing",
+        "recovery position",
+        "not waking but breathing",
+        "breathing casualty"
+      ],
+      "text": "Check responsiveness and normal breathing for no more than about 10 seconds, and call local emergency services for an unresponsive person. If they are breathing normally and there is no suspected head, neck, or back injury, place them on their side in a recovery position to help keep the airway clear, then keep checking breathing and responsiveness. If spinal injury is possible, leave them in the position found unless movement is necessary for immediate safety, CPR, or bleeding control; follow dispatcher instructions. If breathing becomes absent, abnormal, or only gasping, start CPR and use an AED if available.",
+      "source": "American Red Cross · Unresponsive & Breathing Person; Red Cross First Aid Steps",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/unresponsive-and-breathing-person",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US Red Cross; local emergency number varies",
+      "risk": "emergency",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps"
+      ],
+      "sourceEvidence": "Red Cross says responsiveness check ≤10 sec, immediate EMS for unresponsive person, recovery position, but leave in found position with suspected spine injury unless safety/CPR/bleeding requires movement; CPR/AED if no normal breathing/gasping.",
+      "clinicalReviewStatus": "unreviewed_demo"
+    }
+  ],
+  "clinicalReviewStatus": "unreviewed_demo",
+  "clinicalReviewNotice": "Demo educational content only; not clinically reviewed."
+}

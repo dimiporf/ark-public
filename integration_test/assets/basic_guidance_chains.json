@@ -1,0 +1,157 @@
+[
+  [
+    "scene-safety",
+    "What first aid scene safety checks come first?",
+    "Should I check whether it is safe to approach?"
+  ],
+  [
+    "severe-bleeding",
+    "How do I help someone with severe bleeding?",
+    "Should I keep pressure on the wound?"
+  ],
+  [
+    "adult-child-choking",
+    "An adult is choking and cannot speak. What should I do?",
+    "What if they can still cough?"
+  ],
+  [
+    "infant-choking",
+    "My baby is choking. What should I do?",
+    "Should I use abdominal thrusts?"
+  ],
+  [
+    "burns",
+    "How do I cool a thermal burn?",
+    "Can I use ice?"
+  ],
+  [
+    "anaphylaxis",
+    "Someone has anaphylaxis. What do I do?",
+    "What about their epinephrine auto-injector?"
+  ],
+  [
+    "stroke",
+    "What are the warning signs of stroke?",
+    "Should I note when symptoms started?"
+  ],
+  [
+    "seizure",
+    "Someone is having a seizure. What should I do?",
+    "Should I put anything in their mouth?"
+  ],
+  [
+    "adult-cpr-aed",
+    "How do I start adult CPR?",
+    "What do I do when an AED arrives?"
+  ],
+  [
+    "unresponsive-breathing",
+    "Someone is unresponsive but breathing. What should I do?",
+    "Should I keep checking their breathing?"
+  ],
+  [
+    "food-outage-fridge",
+    "What about food in a refrigerator outage?",
+    "Should I open the door to check?"
+  ],
+  [
+    "food-outage-freezer",
+    "What about food during a freezer outage?",
+    "What if it still has ice crystals?"
+  ],
+  [
+    "food-flood-contact",
+    "How should I handle food touched by floodwater?",
+    "What about a damaged can?"
+  ],
+  [
+    "food-emergency-supply",
+    "What should an emergency food supply include?",
+    "What if I cannot cook?"
+  ],
+  [
+    "food-hand-hygiene",
+    "How should I wash before cooking after a disaster?",
+    "What kind of water should I use?"
+  ],
+  [
+    "food-safe-temperatures",
+    "How do I check safe cooking temperature?",
+    "Where do I insert the food thermometer?"
+  ],
+  [
+    "food-separate",
+    "How do I separate raw meat from cooked food?",
+    "Can I reuse the cutting board?"
+  ],
+  [
+    "food-thaw",
+    "How do I thaw frozen meat?",
+    "Can I leave it on the counter?"
+  ],
+  [
+    "food-leftovers",
+    "How soon should I refrigerate leftovers?",
+    "Should I use shallow containers?"
+  ],
+  [
+    "food-reheat",
+    "How should I reheat leftovers?",
+    "How do I check for cold spots in a microwave?"
+  ],
+  [
+    "water-official-advisory",
+    "What do I do during a water advisory?",
+    "Should I follow local instructions?"
+  ],
+  [
+    "water-boiling",
+    "How do I boil water to make it safe?",
+    "How long should the rolling boil last?"
+  ],
+  [
+    "water-chemical-limit",
+    "Can I boil water contaminated by fuel?",
+    "Can boiling remove gasoline?"
+  ],
+  [
+    "water-filter-disinfect",
+    "Can I use a water filter for drinking water?",
+    "Do I still need to disinfect it?"
+  ],
+  [
+    "water-flood-source",
+    "Can I drink from a river after flooding?",
+    "Is there a safer source?"
+  ],
+  [
+    "water-well-flood",
+    "Can I drink from a flooded well?",
+    "Should the well be tested before using it again?"
+  ],
+  [
+    "sanitation-handwashing",
+    "How should I handle handwashing in an emergency?",
+    "What if there is no clean tap water?"
+  ],
+  [
+    "sanitation-floodwater-wounds",
+    "How do I clean a wound exposed to floodwater?",
+    "Should I watch for infection?"
+  ],
+  [
+    "water-storage",
+    "How should I store drinking water?",
+    "Can I reuse a fuel container?"
+  ],
+  [
+    "sanitation-teeth",
+    "How do I brush teeth during a water advisory?",
+    "What kind of water can I use?"
+  ],
+  [
+    "water-nearby-sources",
+    "Where can I find water nearby?",
+    "What about a stream?"
+  ]
+]

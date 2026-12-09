@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "artifactType": "first_aid_review_only_content_candidates",
+  "packageId": "ark.first_aid.en",
+  "basePackageVersion": 7,
+  "basePackageContentSha256": "7ba5aed8cb16bc02740c69149a0d319e1176c50d6de27454bdd64e4a1709108e",
+  "candidateRevision": "v8-candidate-4-20261209",
+  "language": "en",
+  "reviewStatus": "not_reviewed",
+  "releaseEligible": false,
+  "expectedAnswersIncluded": false,
+  "clinicalReviewRequired": false,
+  "note": "Source-based draft additions for independent source-and-logic review. These candidates are not part of the installed or retrievable package and must not be presented as clinically validated guidance. Sources may use different national protocols; reviewers must resolve jurisdictional differences before any integration.",
+  "passages": [
+    {
+      "id": "severe-bleeding-recognition-follow-up-candidate",
+      "topicId": "severe-bleeding",
+      "title": "Recognizing life-threatening bleeding and monitoring",
+      "terms": [
+        "continuous bleeding",
+        "spurting blood",
+        "blood loss",
+        "shock",
+        "bleeding continues"
+      ],
+      "text": "Continuous or spurting external bleeding, or possible signs of shock, can indicate life-threatening bleeding and require immediate emergency help. The American Red Cross notes that a smaller blood loss can be serious in a small child or infant. Apply firm, continuous direct pressure and keep checking breathing, responsiveness, and the person's condition while waiting. Follow dispatcher instructions and provide care only within your training.",
+      "source": "American Red Cross · Life-Threatening External Bleeding",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+      "jurisdiction": "General; emergency contact details vary by location",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "adult-child-choking-cough-follow-up-candidate",
+      "topicId": "adult-child-choking",
+      "title": "Choking when the person can cough or speak",
+      "terms": [
+        "choking but coughing",
+        "effective cough",
+        "can speak",
+        "after choking"
+      ],
+      "text": "If the person can cough, cry, or speak, encourage them to keep coughing and observe them continuously. Do not leave them alone; be ready to act if the cough becomes weak or they can no longer breathe, cough, or speak effectively. If severe choking develops, contact emergency services and follow current certified training and dispatcher instructions.",
+      "source": "American Red Cross · Adult and Child Choking",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking",
+      "jurisdiction": "General; techniques vary by age and local certified training",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "infant-choking-cough-follow-up-candidate",
+      "topicId": "infant-choking",
+      "title": "Infant choking when coughing or crying returns",
+      "terms": [
+        "infant coughing",
+        "baby can cry",
+        "after infant choking"
+      ],
+      "text": "If an infant can cough or cry, encourage the infant to continue coughing and watch them continuously. Do not leave the infant alone; be prepared to act if the condition changes. If severe choking returns or the infant becomes unresponsive, contact emergency services and follow current certified infant first-aid training and dispatcher instructions.",
+      "source": "American Red Cross · Infant Choking",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking",
+      "jurisdiction": "General; use current certified infant first-aid training",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "poisoning-exposure-route-follow-up-candidate",
+      "topicId": "poisoning",
+      "title": "Poison exposure depends on the route",
+      "terms": [
+        "poison in eye",
+        "chemical on skin",
+        "inhaled fumes",
+        "swallowed poison",
+        "exposure route"
+      ],
+      "text": "First aid differs depending on whether a substance was swallowed, splashed in the eye, spilled on skin, or inhaled. Do not guess or apply one route’s instructions to another. For an eye exposure, the cited US Poison Control guidance says to begin rinsing immediately, remove contact lenses, and continue for 15–20 minutes. For skin exposure, it advises removing contaminated clothing and rinsing with running water for at least 15 minutes. For inhaled fumes, move to fresh air while staying away from the fumes. For a swallowed substance, contact a poison expert or local emergency service promptly for substance-specific instructions; do not infer an oral remedy from this passage. Call emergency services for collapse, seizure, breathing trouble, or inability to wake. The cited phone service is US-specific; local poison and emergency pathways vary.",
+      "source": "Poison Control · First Aid Guidelines",
+      "url": "https://www.poison.org/first-aid-for-poisonings",
+      "jurisdiction": "Source is US-based; local poison service and emergency numbers vary",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "anaphylaxis-second-injector-follow-up-candidate",
+      "topicId": "anaphylaxis",
+      "title": "Second prescribed auto-injector and ongoing emergency care",
+      "terms": [
+        "anaphylaxis not improving",
+        "second injector",
+        "second adrenaline auto-injector",
+        "symptoms persist"
+      ],
+      "text": "For suspected anaphylaxis, follow the person’s prescribed action plan and the device instructions. NHS guidance says to use the person’s adrenaline auto-injector and call 999 immediately. Have them lie down and raise their legs; if breathing is difficult, raise their shoulders or let them sit up slowly; if pregnant, have them lie on their left side. Do not let them stand or walk, even if they feel better. If symptoms have not improved 5 minutes after the first injector, NHS guidance says to use a second injector while emergency help is arranged. Anaphylaxis requires immediate hospital treatment. The 5-minute timing and emergency number are UK-specific; follow local emergency-dispatch advice and the person’s prescribed plan.",
+      "source": "NHS · Anaphylaxis",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "jurisdiction": "NHS guidance; verify local protocol and prescribed action plan",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "burns-cooling-duration-follow-up-candidate",
+      "topicId": "burns",
+      "title": "Cooling a thermal burn when running water is unavailable",
+      "terms": [
+        "burn cooling duration",
+        "no running water burn",
+        "cool burn",
+        "wet towel burn"
+      ],
+      "text": "For a thermal burn or scald, NHS guidance recommends cool running water for 20 minutes as soon as possible and within 3 hours. If running water is unavailable, that source lists cool bottled water or a wet towel as alternatives. Do not remove anything stuck to the burn. The same NHS source says to seek emergency care for a very large or deep burn, a burn on the face, genitals or bottom, or a chemical or electrical burn. This timing and care pathway are UK NHS guidance; local services may differ.",
+      "source": "NHS · Burns and scalds",
+      "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+      "jurisdiction": "NHS guidance; review for intended deployment jurisdiction and burn severity",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "hypoglycemia-unresponsive-follow-up-candidate",
+      "topicId": "hypoglycemia",
+      "title": "Unresponsive person and recovery after suspected hypoglycemia",
+      "terms": [
+        "hypoglycemia unconscious",
+        "low blood sugar cannot swallow",
+        "glucagon follow-up",
+        "hypoglycemia recovers"
+      ],
+      "text": "If a person with suspected severe low blood sugar is unconscious, do not give food or drink by mouth. NHS guidance says to place them in the recovery position and give glucagon only if it is available and the helper knows how to use it. Call 999 if glucagon is unavailable or unfamiliar, they have been drinking alcohol, or they have not recovered within 10 minutes after glucagon. If they begin recovering within 10 minutes and can swallow safely, the NHS advises giving food or drink that raises blood sugar and staying with them until fully recovered. These are UK NHS instructions; follow local emergency-dispatch advice. Do not assume unconsciousness is caused by low blood sugar.",
+      "source": "NHS · Low blood sugar (hypoglycaemia)",
+      "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "jurisdiction": "NHS guidance; follow local emergency and personal care plans",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "electrical-injury-scene-safety-follow-up-candidate",
+      "topicId": "electrical-injury",
+      "title": "Electrical injury: do not approach an active hazard",
+      "terms": [
+        "electrical shock responder safety",
+        "live wire",
+        "power line down",
+        "electrical source not isolated"
+      ],
+      "text": "Do not touch a person who may still be in contact with electricity. Call or ask someone to call local emergency medical services immediately; for a downed line, also contact the relevant utility. For a household electrical source only, switch off power only if you can reach the switch without approaching the person, water, or an electrical hazard. Never approach or touch a fallen power line, enter standing water near electrical equipment, or apply household advice to a downed-line or high-voltage scene. Once the source is isolated and the person is no longer in contact with it, follow the dispatcher’s instructions. This passage covers scene safety, not post-shock assessment.",
+      "source": "CDC · What to Do to Protect Yourself From Electrical Hazards",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html",
+      "jurisdiction": "CDC guidance; electrical-system and emergency-service details vary by location",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false,
+      "additionalSources": [
+        "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html",
+        "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/first-aid/"
+      ]
+    },
+    {
+      "id": "adult-child-choking-after-relief-candidate",
+      "topicId": "adult-child-choking",
+      "title": "Medical assessment after choking is relieved",
+      "terms": [
+        "object came out",
+        "choking stopped",
+        "after abdominal thrusts",
+        "after choking treatment",
+        "obstruction relieved"
+      ],
+      "text": "Resuscitation Council UK guidance recommends that anyone successfully treated for choking with abdominal thrusts or chest compressions be evaluated by a healthcare practitioner because complications or injuries may occur. The NHS advises getting medical help for a child even when the object has come out, because part may remain or the child may have been injured. These are UK sources; follow local emergency-dispatch and medical advice.",
+      "source": "Resuscitation Council UK · 2025 First Aid Guidelines; NHS · How to stop a child from choking",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+      "additionalSources": [
+        "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
+      ],
+      "jurisdiction": "UK sources; confirm local assessment pathway and dispatcher advice",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "infant-choking-after-relief-candidate",
+      "topicId": "infant-choking",
+      "title": "Medical assessment after an infant choking episode",
+      "terms": [
+        "baby object came out",
+        "infant choking stopped",
+        "after infant back blows",
+        "after choking treatment"
+      ],
+      "text": "The NHS advises getting medical help for a child even if the choking object has come out, because part of it may remain or the child may have been injured. This pediatric advice is from the UK; follow the local emergency-dispatch and medical pathway.",
+      "source": "NHS · How to stop a child from choking",
+      "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/",
+      "additionalSources": [],
+      "jurisdiction": "UK sources; confirm local pediatric assessment pathway",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "poisoning-monitoring-while-waiting-candidate",
+      "topicId": "poisoning",
+      "title": "Monitoring and preserving information after possible poisoning",
+      "terms": [
+        "monitor after poisoning",
+        "poison symptoms later",
+        "packaging for poison",
+        "while waiting for poison advice"
+      ],
+      "text": "NHS guidance notes that poisoning symptoms can take hours or days to appear, so seek medical advice promptly even when symptoms are not yet present. While waiting, keep checking breathing and responsiveness, keep talking to an awake person, and retain the product container, packaging, medicine, or label to show healthcare professionals if possible. Do not induce vomiting. The NHS advises giving nothing to eat or drink; follow the local poison-information service and emergency dispatcher because routes and substance-specific advice can differ.",
+      "source": "NHS · Poisoning",
+      "url": "https://www.nhs.uk/conditions/poisoning/",
+      "jurisdiction": "NHS guidance; local poison service, emergency numbers, and substance-specific advice vary",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "severe-bleeding-shock-recognition-candidate",
+      "topicId": "severe-bleeding",
+      "title": "Recognizing possible shock with severe bleeding",
+      "terms": [
+        "bleeding shock signs",
+        "pale cold clammy",
+        "rapid weak pulse",
+        "shock while bleeding",
+        "condition worsening"
+      ],
+      "text": "American Red Cross guidance lists a rapid, weak heartbeat; rapid breathing; pale, gray, cool, or moist skin; changed responsiveness such as confusion or restlessness; nausea or vomiting; and excessive thirst as possible signs of shock. These signs are not an exhaustive checklist, and their absence does not rule out shock. Suspected shock needs immediate medical attention. Call local emergency services, continue care for the bleeding within your training, and keep watching breathing and responsiveness while following dispatcher instructions.",
+      "source": "American Red Cross · Shock; Life-Threatening External Bleeding",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/shock",
+      "additionalSources": [
+        "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
+      ],
+      "jurisdiction": "US source; local emergency services and protocols vary",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "burn-cooling-hypothermia-caution-candidate",
+      "topicId": "burns",
+      "title": "Preventing hypothermia while cooling a burn",
+      "terms": [
+        "burn cooling child cold",
+        "large burn hypothermia",
+        "burn cooling too long",
+        "burn cooling maximum"
+      ],
+      "text": "The American Red Cross Scientific Advisory Council's 2019 advisory recommends monitoring for hypothermia when cooling large burns or burns in small children, and avoiding cooling beyond 40 minutes because of hypothermia risk. It recommends cool or cold running water for at least 10 minutes, ideally 20 minutes; NHS guidance recommends 20 minutes. Keep the minimum-duration wording attributed to its source and choose the intended local protocol before integration; account for burn size and the person's condition.",
+      "source": "American Red Cross Scientific Advisory Council · Burn Cooling advisory; NHS · Burns and scalds",
+      "url": "https://www.redcross.org/content/dam/redcross/docs/Burn%20Cooling%E2%80%94ADVISORY.pdf",
+      "additionalSources": [
+        "https://www.nhs.uk/conditions/burns-and-scalds/"
+      ],
+      "jurisdiction": "US and UK sources; clinical reviewer must resolve protocol before use",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "electrical-injury-downed-line-boundary-candidate",
+      "topicId": "electrical-injury",
+      "title": "Downed power lines require distance and professional response",
+      "terms": [
+        "downed power line",
+        "fallen wire",
+        "live power line",
+        "power line in water"
+      ],
+      "text": "Assume a fallen power line is live. Do not touch it, anything it is touching, or approach it; keep other people away and contact the local utility and emergency services. Do not drive through standing water where fallen lines may be present. CDC guidance says that if a line falls across a moving vehicle, stay inside and drive away from the line if possible; if the vehicle stalls, remain inside, do not turn off the ignition, warn others not to approach, and call for utility and emergency help. These are US CDC/OSHA hazard instructions; follow the local utility and responder directions. Post-shock first aid is covered separately.",
+      "source": "CDC · What to Do to Protect Yourself From Electrical Hazards; OSHA · Electrical Safety Quick Card",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html",
+      "additionalSources": [
+        "https://www.osha.gov/sites/default/files/publications/OSHA4281.pdf"
+      ],
+      "jurisdiction": "CDC and OSHA sources are US-based; utility and emergency-response guidance varies by location",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    },
+    {
+      "id": "scene-safety-emergency-call-handoff-candidate",
+      "topicId": "scene-safety",
+      "title": "What to tell an emergency call handler",
+      "terms": [
+        "what should i tell emergency services",
+        "what to tell the dispatcher",
+        "information for the call handler",
+        "what should i report on the emergency call",
+        "emergency call location and symptoms",
+        "what information should i give the ambulance service"
+      ],
+      "text": "When contacting your local emergency service, follow the call handler’s questions and instructions; do not treat this list as a script or delay the call or first aid to prepare details. Depending on the local service, useful information to have ready may include the exact location (an address or nearby landmark), a callback number, and what happened or the main problem. Be ready to say whether the person is awake and breathing normally and describe the main symptoms or changes. If known and requested, share the person’s age, relevant medical conditions, medicines and allergies. Stay with the person if it is safe, and promptly update the service if the person’s condition or your location changes. Local emergency numbers, call questions, and response pathways vary. In England, NHS guidance notes that calling 999 does not always mean an ambulance will be sent.",
+      "source": "NHS · When to call 999; American Red Cross · First Aid Steps; South Western Ambulance Service NHS · What to expect when calling 999",
+      "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/",
+      "additionalSources": [
+        "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/",
+        "https://www.redcross.org/take-a-class/first-aid/performing-first-aid/first-aid-steps"
+      ],
+      "jurisdiction": "Sources are from UK NHS/ambulance services and US Red Cross; local emergency numbers, call questions, and response pathways vary.",
+      "risk": "emergency",
+      "reviewStatus": "not_reviewed",
+      "clinicalStatus": "not_clinically_validated",
+      "retrievalEligible": false
+    }
+  ],
+  "independentSourceLogicReviewRequired": true,
+  "clinicalApprovalStatus": "not_claimed",
+  "retrievalEligible": false
+}

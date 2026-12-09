@@ -1,0 +1,489 @@
+{
+  "id": "ark.emergency_core.en",
+  "version": 2,
+  "encoding": "UTF-8",
+  "module": "Emergency core",
+  "scope": "General emergency water, shelter, food safety, communications, and navigation orientation. Follow current local authorities and emergency services; not a substitute for professional advice.",
+  "passages": [
+    {
+      "id": "water-official-advisory",
+      "title": "Water safety: follow local advisories",
+      "terms": [
+        "water advisory",
+        "boil water notice",
+        "unsafe tap water",
+        "water contamination",
+        "drinking water"
+      ],
+      "text": "After an emergency, use bottled, boiled, or treated water as directed by local health and water authorities. If authorities issue a boil-water or do-not-use advisory, follow its exact instructions. Until the source is declared safe, use safe water for drinking, food preparation, brushing teeth, and infant formula. Local advisories take priority over general guidance.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; local health and water authority notices take priority",
+      "risk": "high"
+    },
+    {
+      "id": "water-boiling",
+      "title": "Emergency water: boiling",
+      "terms": [
+        "boil water",
+        "boiling water",
+        "rolling boil",
+        "disinfect water"
+      ],
+      "text": "When boiling is the recommended treatment and the water is not known to contain fuel or toxic chemicals, bring clear water to a rolling boil for 1 minute; above 6,500 feet (about 2,000 m), boil for 3 minutes. Let it cool and store it in a clean, covered container. Follow any different local health authority instructions.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "CDC guidance; confirm local advisories and elevation-specific instructions",
+      "risk": "high"
+    },
+    {
+      "id": "water-chemical-limit",
+      "title": "Water contaminated by chemicals or fuel",
+      "terms": [
+        "fuel in water",
+        "chemical contamination water",
+        "gasoline water",
+        "gasoline in water",
+        "water contaminated by fuel",
+        "toxic water"
+      ],
+      "text": "Boiling, filtering, or disinfecting does not make water containing fuel, toxic chemicals, or radioactive material safe to drink. Do not drink it, cook with it, or use it for hygiene. Use a different known-safe source and ask local health authorities for instructions.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; contact local health authority for contamination-specific advice",
+      "risk": "high"
+    },
+    {
+      "id": "water-filter-disinfect",
+      "title": "Emergency water: filtering may need disinfection",
+      "terms": [
+        "filter water",
+        "water filter",
+        "portable filter",
+        "water purification"
+      ],
+      "text": "A portable filter may not remove all disease-causing germs. CDC advises filtering and then disinfecting when the selected filter does not remove viruses or when its instructions call for additional treatment. Use a product intended for drinking water and follow its label and local health guidance. Neither filtration nor disinfection removes fuel or toxic chemicals.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; treatment depends on the device, contaminant, and local guidance",
+      "risk": "high"
+    },
+    {
+      "id": "water-flood-source",
+      "title": "Avoid floodwater as a drinking source",
+      "terms": [
+        "floodwater drinking",
+        "flood water source",
+        "river after flood",
+        "stream after flood"
+      ],
+      "text": "Floodwater and water from rivers, streams, or wells affected by flooding may contain sewage, germs, fuel, or chemicals. Do not assume that clear-looking water is safe. Use bottled water or another source confirmed safe by local authorities; ordinary boiling cannot remove chemical contamination.",
+      "source": "CDC · Find Clean Water in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; consult local health authorities about local sources and advisories",
+      "risk": "high"
+    },
+    {
+      "id": "water-well-flood",
+      "title": "Private well after flooding",
+      "terms": [
+        "flooded well",
+        "well water flood",
+        "private well"
+      ],
+      "text": "If floodwater may have reached a private well, use another safe water source until local health authorities advise that the well is safe. Follow their inspection, disinfection, and testing directions; boiling alone does not address possible fuel or chemical contamination.",
+      "source": "CDC · How to Disinfect Wells After an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Private wells; coordinate with local health authority and follow local procedure",
+      "risk": "high"
+    },
+    {
+      "id": "sanitation-handwashing",
+      "title": "Emergency handwashing",
+      "terms": [
+        "handwashing emergency",
+        "wash hands disaster",
+        "no clean water hands"
+      ],
+      "text": "During an emergency, wash hands with soap and clean water, especially before preparing or eating food, after using the toilet, and after cleanup. If soap and clean water are unavailable, CDC recommends alcohol-based hand sanitizer with at least 60% alcohol; sanitizer may work less well on visibly dirty or greasy hands and does not remove harmful chemicals.",
+      "source": "CDC · Guidelines for Personal Hygiene During an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow local water advisories for handwashing water",
+      "risk": "moderate"
+    },
+    {
+      "id": "sanitation-floodwater-wounds",
+      "title": "Open wounds and floodwater",
+      "terms": [
+        "wound floodwater",
+        "cut flood water",
+        "wound contaminated water"
+      ],
+      "text": "Avoid exposing open wounds to floodwater, sewage-contaminated water, or brackish water. Keep wounds clean with safe water and covered with a waterproof bandage. Seek medical care promptly for a wound that becomes red, swollen, or begins oozing.",
+      "source": "CDC · Guidelines for Personal Hygiene During an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; seek local medical advice for wound exposure or infection signs",
+      "risk": "high"
+    },
+    {
+      "id": "shelter-evacuation-orders",
+      "title": "Evacuation orders take priority",
+      "terms": [
+        "evacuation order",
+        "evacuate now",
+        "shelter location",
+        "evacuation route"
+      ],
+      "text": "If local officials order an evacuation, leave promptly using designated routes and follow official instructions. Do not rely on a general shelter-in-place suggestion when an evacuation order applies. Check local emergency management for open shelters and route closures.",
+      "source": "FEMA Ready.gov · Hurricanes",
+      "url": "https://www.ready.gov/hurricanes",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. examples; use the local civil protection or emergency-management authority elsewhere",
+      "risk": "high"
+    },
+    {
+      "id": "shelter-flood-high-ground",
+      "title": "Rising water: move to higher ground",
+      "terms": [
+        "rising water",
+        "flash flood",
+        "flood shelter",
+        "flooding campsite"
+      ],
+      "text": "If water is rising or a flash-flood warning applies, move to higher ground early and follow local evacuation instructions. Avoid ravines, drainage channels, low-lying ground, and water routes that can flood quickly. Do not shelter in a location that may become isolated by rising water.",
+      "source": "FEMA Ready.gov · Hurricanes; NPS · Finding and Setting Up a Campsite",
+      "url": "https://www.ready.gov/hurricanes",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General hazard principle; follow local alerts and evacuation routes",
+      "risk": "high"
+    },
+    {
+      "id": "shelter-floodwater-crossing",
+      "title": "Do not walk or drive through floodwater",
+      "terms": [
+        "cross flood water",
+        "walk through floodwater",
+        "drive flooded road",
+        "flooded road"
+      ],
+      "text": "Do not walk, swim, or drive through floodwater. Water may be deeper or faster-moving than it appears and may conceal hazards. Turn around and use an official alternate route; if trapped by rising water, contact emergency services and move to safer higher ground if possible.",
+      "source": "CDC · Prevent Diarrheal Illness After a Disaster",
+      "url": "https://www.cdc.gov/water-emergency/safety/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow local emergency instructions",
+      "risk": "high"
+    },
+    {
+      "id": "shelter-lightning-safe-place",
+      "title": "Thunderstorm: choose substantial shelter",
+      "terms": [
+        "lightning shelter",
+        "thunderstorm outside",
+        "hear thunder camping",
+        "tent lightning"
+      ],
+      "text": "If you hear thunder, go promptly to a substantial fully enclosed building or a hard-topped vehicle. A tent, porch, picnic shelter, small shed, or other open shelter does not provide safe lightning protection. Follow local weather alerts and remain sheltered for at least 30 minutes after the last thunder.",
+      "source": "National Weather Service · Lightning Safety Outdoors",
+      "url": "https://www.weather.gov/safety/lightning-outdoors",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General weather guidance; local warnings take priority",
+      "risk": "high"
+    },
+    {
+      "id": "shelter-campsite-hazards",
+      "title": "Choose a campsite away from flood and tree hazards",
+      "terms": [
+        "campsite hazards",
+        "dead tree campsite",
+        "falling branches camp",
+        "ravine campsite"
+      ],
+      "text": "Before camping, check for flash-flood routes, ravines, exposed ridges, wind exposure, and dead or damaged trees or branches overhead. Do not camp beneath dead branches or in a ravine that could flood. If severe weather threatens, seek a safer substantial shelter rather than relying on a tent for lightning protection.",
+      "source": "National Park Service · Finding and Setting Up a Campsite",
+      "url": "https://home.nps.gov/subjects/camping/finding-and-setting-up-a-campsite.htm",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Outdoor camping guidance; local park/campground restrictions apply",
+      "risk": "high"
+    },
+    {
+      "id": "shelter-generator-co",
+      "title": "Generator placement and carbon monoxide",
+      "terms": [
+        "generator indoors",
+        "generator garage",
+        "generator in the garage",
+        "generator is running in the garage",
+        "generator distance window",
+        "carbon monoxide generator"
+      ],
+      "text": "Never operate a fuel-powered generator indoors, in a garage, or in another enclosed or partly enclosed space. CDC says to place it at least 20 feet from doors, windows, and vents, with exhaust pointed away from buildings, and to use a battery-powered or battery-backup carbon-monoxide detector indoors. Follow the generator manufacturer’s instructions and local guidance.",
+      "source": "CDC · Protect Yourself During a Power Outage",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "CDC/U.S. distance guidance; check local regulations and equipment instructions",
+      "risk": "critical"
+    },
+    {
+      "id": "shelter-combustion-appliances",
+      "title": "Do not use outdoor cooking devices indoors",
+      "terms": [
+        "camp stove indoors",
+        "grill indoors",
+        "charcoal indoors",
+        "heater carbon monoxide"
+      ],
+      "text": "Never use a charcoal grill, hibachi, lantern, or portable camping stove inside a home, tent, or camper. Combustion can produce carbon monoxide that accumulates in enclosed or partly enclosed spaces. Use only equipment specifically approved for indoor use and exactly as its manufacturer directs; ventilation by opening a window does not make an outdoor appliance safe indoors.",
+      "source": "CDC · Protect Yourself During a Power Outage",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General CO warning; follow manufacturer and local fire-safety guidance",
+      "risk": "critical"
+    },
+    {
+      "id": "food-outage-fridge",
+      "title": "Refrigerated food during a power outage",
+      "terms": [
+        "food refrigerator outage",
+        "power outage",
+        "power out food",
+        "food safe no electricity"
+      ],
+      "text": "Keep refrigerator doors closed during an outage. Food in an unopened refrigerator generally stays cold for about 4 hours. After that, discard perishable food such as meat, poultry, fish, eggs, and leftovers unless a reliable thermometer and official food-safety chart show it remained at a safe temperature. Never taste food to decide whether it is safe.",
+      "source": "FoodSafety.gov · Food Safety During a Power Outage",
+      "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. food-safety guidance; follow local public-health advice",
+      "risk": "high"
+    },
+    {
+      "id": "food-outage-freezer",
+      "title": "Frozen food after a power outage",
+      "terms": [
+        "freezer outage food",
+        "power outage",
+        "frozen food",
+        "thawed food outage",
+        "frozen food power cut"
+      ],
+      "text": "A closed full freezer may keep food cold for about 48 hours, or about 24 hours if half-full. Food that still has ice crystals or is at 40°F (4°C) or below can generally be refrozen or cooked; discard perishables that have been above 40°F (4°C) for 2 hours or more. Check the current FoodSafety.gov chart for the item and conditions; do not taste-test.",
+      "source": "FoodSafety.gov · Food Safety in a Disaster or Emergency",
+      "url": "https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. food-safety guidance; follow local public-health advice",
+      "risk": "high"
+    },
+    {
+      "id": "food-flood-contact",
+      "title": "Food exposed to floodwater",
+      "terms": [
+        "food floodwater",
+        "flooded food",
+        "food contaminated flood"
+      ],
+      "text": "Do not eat food that has touched floodwater or stormwater. Discard food in damaged, unsealed, or contaminated packaging according to local public-health guidance. Do not rely on smell, appearance, rinsing, or cooking to make floodwater-exposed food safe.",
+      "source": "FoodSafety.gov · Food Safety in a Disaster or Emergency",
+      "url": "https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General food-safety principle; consult local public-health authorities for cleanup/disposal",
+      "risk": "high"
+    },
+    {
+      "id": "food-emergency-supply",
+      "title": "Plan emergency food for utility loss",
+      "terms": [
+        "emergency food supply",
+        "food without cooking",
+        "outage food plan"
+      ],
+      "text": "Plan shelf-stable foods that need little or no cooking, water, or refrigeration, and account for infants, special diets, and pets. Store food above likely floodwater. Choose supplies that fit the household and local public-health advice; this passage is not an individual nutrition plan.",
+      "source": "FoodSafety.gov · Food Safety in a Disaster or Emergency",
+      "url": "https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General planning; account for individual medical and dietary needs",
+      "risk": "moderate"
+    },
+    {
+      "id": "food-hand-hygiene",
+      "title": "Hand hygiene before food preparation",
+      "terms": [
+        "prepare food emergency",
+        "food hygiene disaster",
+        "wash before cooking"
+      ],
+      "text": "Wash hands with soap and safe water before preparing or eating food and after toilet use or cleanup. If local authorities say tap water is unsafe, use bottled, boiled, or treated water for food preparation and follow the advisory. Sanitizer is not a substitute when hands are visibly dirty or chemically contaminated.",
+      "source": "CDC · Prevent Diarrheal Illness After a Disaster",
+      "url": "https://www.cdc.gov/water-emergency/safety/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow local water and food-safety advisories",
+      "risk": "moderate"
+    },
+    {
+      "id": "food-safe-temperatures",
+      "title": "Cook food to verified safe temperatures",
+      "terms": [
+        "safe cooking temperature",
+        "food thermometer",
+        "undercooked meat"
+      ],
+      "text": "Use a food thermometer and the current USDA safe-temperature chart for the specific food. Color, smell, or cooking time alone cannot reliably confirm safe internal temperature. If a thermometer is unavailable, choose ready-to-eat food rather than guessing about high-risk meat or seafood.",
+      "source": "USDA FSIS · Safe Minimum Internal Temperature Chart",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. USDA chart; food-safety temperature guidance may vary by jurisdiction",
+      "risk": "moderate"
+    },
+    {
+      "id": "comms-family-plan",
+      "title": "Make and share a family emergency communication plan",
+      "terms": [
+        "emergency communication plan",
+        "family contact plan",
+        "out of area contact",
+        "meeting point disaster"
+      ],
+      "text": "Agree on an out-of-area contact, meeting places, and how household members will check in if separated. Share and print contact details, account for people who need assistance, and practice the plan. Follow local emergency-management instructions during an incident.",
+      "source": "Ready.gov · Make a Plan",
+      "url": "https://www.ready.gov/plan",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. preparedness resource; adapt emergency contacts and services locally",
+      "risk": "moderate"
+    },
+    {
+      "id": "comms-text-low-bandwidth",
+      "title": "Use short check-in messages when networks are congested",
+      "terms": [
+        "network congested emergency",
+        "text message disaster",
+        "phone network outage"
+      ],
+      "text": "Include text messaging and a short check-in format in the household plan, such as who is safe and their location. Practice the plan in advance. Message delivery is not guaranteed; if someone faces immediate danger, use the local emergency number or another official emergency channel when available.",
+      "source": "Ready.gov · Family Emergency Communication Plan",
+      "url": "https://www.ready.gov/sites/default/files/2020-03/family-emergency-communication-planning-document.pdf",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. preparedness resource; adapt channels and emergency numbers locally",
+      "risk": "moderate"
+    },
+    {
+      "id": "comms-official-alerts",
+      "title": "Use official alerts for changing hazards",
+      "terms": [
+        "emergency alerts",
+        "weather warning",
+        "official hazard alert",
+        "evacuation alert"
+      ],
+      "text": "Use official local emergency-management and weather-service alerts to make time-sensitive decisions about evacuation, shelter, and route closures. A general offline guide cannot know current local conditions. Follow instructions from the responsible authorities and verify the source of forwarded messages.",
+      "source": "Ready.gov · Make a Plan",
+      "url": "https://www.ready.gov/sites/default/files/2020-03/ready_know-your-alerts-and-warnings.pdf",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Local alert systems vary; use the official authority for the current location",
+      "risk": "high"
+    },
+    {
+      "id": "navigation-lost-stop",
+      "title": "Lost outdoors: pause and assess",
+      "terms": [
+        "lost hiking",
+        "lost outdoors",
+        "lost on trail",
+        "cannot find trail",
+        "disoriented trail"
+      ],
+      "text": "If lost outdoors, pause and calmly assess your situation. Use a map, compass, GPS, or visible landmarks to identify your location. Retrace your route only if it is safe and you are confident; if you cannot safely self-rescue, contact emergency services and stay put unless remaining there presents an immediate threat.",
+      "source": "National Park Service · Outdoor Emergency Plan",
+      "url": "https://home.nps.gov/articles/gtgemergencyplan.htm",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Outdoor guidance; follow local rescue service instructions",
+      "risk": "high"
+    },
+    {
+      "id": "navigation-rescue-report",
+      "title": "Information to give rescuers",
+      "terms": [
+        "what tell rescue",
+        "rescue location information",
+        "lost hiker call",
+        "GPS coordinates emergency"
+      ],
+      "text": "When contacting rescuers, share your coordinates if available, trail or starting area, last known location, visible landmarks, party size, injuries or medical needs, clothing, equipment, and a callback method. Do not delay a call for help while trying to collect every detail; follow the dispatcher’s questions and instructions.",
+      "source": "National Park Service · Outdoor Emergency Plan",
+      "url": "https://home.nps.gov/articles/gtgemergencyplan.htm",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. National Park Service source; local rescue agencies may request different details",
+      "risk": "high"
+    },
+    {
+      "id": "navigation-stay-put",
+      "title": "Stay findable while awaiting rescue",
+      "terms": [
+        "stay put lost",
+        "wait for rescuers",
+        "search rescue lost hiker"
+      ],
+      "text": "If you have contacted rescue and are waiting, stay in a safe, findable place; moving can make it harder for responders to locate you. Move only if the current location has an immediate danger such as rising water, fire, or falling debris, and tell rescuers if you relocate.",
+      "source": "National Park Service · Outdoor Emergency Plan",
+      "url": "https://home.nps.gov/articles/gtgemergencyplan.htm",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Outdoor guidance; follow emergency dispatcher instructions",
+      "risk": "high"
+    },
+    {
+      "id": "navigation-map-compass",
+      "title": "Prepare navigation before a trip",
+      "terms": [
+        "map compass hiking",
+        "offline navigation plan",
+        "trail navigation"
+      ],
+      "text": "Before entering remote terrain, carry a suitable map and compass and know how to use them; do not depend on a phone signal or battery alone. Share the planned route and expected return time with a trusted contact, and check official trail and weather information before departure.",
+      "source": "National Park Service · Yosemite Wilderness Safety",
+      "url": "https://www.nps.gov/yose/planyourvisit/wilderness_safety.htm",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Outdoor guidance; check current local closures and conditions",
+      "risk": "moderate"
+    },
+    {
+      "id": "navigation-route-hazards",
+      "title": "Do not route through closed or hazardous areas",
+      "terms": [
+        "closed trail",
+        "blocked evacuation route",
+        "unsafe route flood",
+        "route closure emergency"
+      ],
+      "text": "Use official route-closure and hazard information. Do not cross floodwater or enter a closed trail or road because a map suggests it is shorter. Follow marked evacuation routes and current instructions from local authorities.",
+      "source": "FEMA Ready.gov · Hurricanes; CDC · Prevent Diarrheal Illness After a Disaster",
+      "url": "https://www.ready.gov/hurricanes",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General hazard principle; use current local closures and evacuation guidance",
+      "risk": "high"
+    },
+    {
+      "id": "conflict-suspicious-ordnance",
+      "title": "Conflict debris: avoid suspected explosive objects",
+      "terms": [
+        "unexploded ordnance",
+        "suspicious object after conflict",
+        "shell found",
+        "old grenade",
+        "landmine",
+        "mine in field",
+        "war debris"
+      ],
+      "text": "Mines, shells, grenades, and other explosive remnants can remain deadly long after fighting stops. Never approach, touch, move, or try to identify a suspicious object. Keep other people away without going closer; move back along the route you used if it is safe, then report it from a safe place to local authorities or a qualified mine-action organization. Do not attempt to clear it yourself.",
+      "source": "ICRC · Explosive Remnants of War; ICRC · Afghanistan: Mines and unexploded ordnance",
+      "url": "https://www.icrc.org/en/law-and-policy/explosive-remnants-war",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General civilian safety advice; reporting channels vary by location",
+      "risk": "critical"
+    }
+  ]
+}

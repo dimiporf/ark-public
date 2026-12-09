@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.ark.mvp'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'org.ark.mvp'
+        minSdk 28
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs += ['../engine/src/main/java']
+            assets.setSrcDirs(['../assets'])
+        }
+    }
+}
+
+dependencies {
+    implementation 'com.google.mediapipe:tasks-genai:0.10.27'
+    testImplementation 'junit:junit:4.13.2'
+}

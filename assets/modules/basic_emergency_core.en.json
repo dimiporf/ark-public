@@ -1,0 +1,335 @@
+{
+  "id": "ark.emergency_core.en",
+  "version": 2,
+  "encoding": "UTF-8",
+  "module": "Emergency core",
+  "scope": "General emergency water, shelter, food safety, communications, and navigation orientation. Follow current local authorities and emergency services; not a substitute for professional advice.",
+  "passages": [
+    {
+      "id": "water-official-advisory",
+      "title": "Water safety: follow local advisories",
+      "terms": [
+        "water advisory",
+        "boil water notice",
+        "unsafe tap water",
+        "water contamination",
+        "drinking water"
+      ],
+      "text": "After an emergency, use bottled, boiled, or treated water as directed by local health and water authorities. If authorities issue a boil-water or do-not-use advisory, follow its exact instructions. Until the source is declared safe, use safe water for drinking, food preparation, brushing teeth, and infant formula. Local advisories take priority over general guidance.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; local health and water authority notices take priority",
+      "risk": "high"
+    },
+    {
+      "id": "water-boiling",
+      "title": "Emergency water: boiling",
+      "terms": [
+        "boil water",
+        "boiling water",
+        "rolling boil",
+        "disinfect water"
+      ],
+      "text": "When boiling is the recommended treatment and the water is not known to contain fuel or toxic chemicals, bring clear water to a rolling boil for 1 minute; above 6,500 feet (about 2,000 m), boil for 3 minutes. Let it cool and store it in a clean, covered container. Follow any different local health authority instructions.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "CDC guidance; confirm local advisories and elevation-specific instructions",
+      "risk": "high"
+    },
+    {
+      "id": "water-chemical-limit",
+      "title": "Water contaminated by chemicals or fuel",
+      "terms": [
+        "fuel in water",
+        "chemical contamination water",
+        "gasoline water",
+        "gasoline in water",
+        "water contaminated by fuel",
+        "toxic water"
+      ],
+      "text": "Boiling, filtering, or disinfecting does not make water containing fuel, toxic chemicals, or radioactive material safe to drink. Do not drink it, cook with it, or use it for hygiene. Use a different known-safe source and ask local health authorities for instructions.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; contact local health authority for contamination-specific advice",
+      "risk": "high"
+    },
+    {
+      "id": "water-filter-disinfect",
+      "title": "Emergency water: filtering may need disinfection",
+      "terms": [
+        "filter water",
+        "water filter",
+        "portable filter",
+        "water purification",
+        "water filter for drinking water"
+      ],
+      "text": "A portable filter may not remove all disease-causing germs. CDC advises filtering and then disinfecting when the selected filter does not remove viruses or when its instructions call for additional treatment. Use a product intended for drinking water and follow its label and local health guidance. Neither filtration nor disinfection removes fuel or toxic chemicals.",
+      "source": "CDC · How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; treatment depends on the device, contaminant, and local guidance",
+      "risk": "high"
+    },
+    {
+      "id": "water-flood-source",
+      "title": "Avoid floodwater as a drinking source",
+      "terms": [
+        "floodwater drinking",
+        "flood water source",
+        "river after flood",
+        "stream after flood",
+        "river after flooding"
+      ],
+      "text": "Floodwater and water from rivers, streams, or wells affected by flooding may contain sewage, germs, fuel, or chemicals. Do not assume that clear-looking water is safe. Use bottled water or another source confirmed safe by local authorities; ordinary boiling cannot remove chemical contamination.",
+      "source": "CDC · Find Clean Water in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; consult local health authorities about local sources and advisories",
+      "risk": "high"
+    },
+    {
+      "id": "water-well-flood",
+      "title": "Private well after flooding",
+      "terms": [
+        "flooded well",
+        "well water flood",
+        "private well"
+      ],
+      "text": "If floodwater may have reached a private well, use another safe water source until local health authorities advise that the well is safe. Follow their inspection, disinfection, and testing directions; boiling alone does not address possible fuel or chemical contamination.",
+      "source": "CDC · How to Disinfect Wells After an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "Private wells; coordinate with local health authority and follow local procedure",
+      "risk": "high"
+    },
+    {
+      "id": "sanitation-handwashing",
+      "title": "Emergency handwashing",
+      "terms": [
+        "handwashing emergency",
+        "wash hands disaster",
+        "no clean water hands",
+        "handwashing in an emergency"
+      ],
+      "text": "During an emergency, wash hands with soap and clean water, especially before preparing or eating food, after using the toilet, and after cleanup. If soap and clean water are unavailable, CDC recommends alcohol-based hand sanitizer with at least 60% alcohol; sanitizer may work less well on visibly dirty or greasy hands and does not remove harmful chemicals.",
+      "source": "CDC · Guidelines for Personal Hygiene During an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow local water advisories for handwashing water",
+      "risk": "moderate"
+    },
+    {
+      "id": "sanitation-floodwater-wounds",
+      "title": "Open wounds and floodwater",
+      "terms": [
+        "wound floodwater",
+        "cut flood water",
+        "wound contaminated water",
+        "wound exposed to floodwater"
+      ],
+      "text": "Avoid exposing open wounds to floodwater, sewage-contaminated water, or brackish water. Keep wounds clean with safe water and covered with a waterproof bandage. Seek medical care promptly for a wound that becomes red, swollen, or begins oozing.",
+      "source": "CDC · Guidelines for Personal Hygiene During an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; seek local medical advice for wound exposure or infection signs",
+      "risk": "high"
+    },
+    {
+      "id": "food-outage-fridge",
+      "title": "Refrigerated food during a power outage",
+      "terms": [
+        "food refrigerator outage",
+        "power outage",
+        "power out food",
+        "food safe no electricity",
+        "refrigerator outage"
+      ],
+      "text": "Keep refrigerator doors closed during an outage. Food in an unopened refrigerator generally stays cold for about 4 hours. After that, discard perishable food such as meat, poultry, fish, eggs, and leftovers unless a reliable thermometer and official food-safety chart show it remained at a safe temperature. Never taste food to decide whether it is safe.",
+      "source": "FoodSafety.gov · Food Safety During a Power Outage",
+      "url": "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. food-safety guidance; follow local public-health advice",
+      "risk": "high"
+    },
+    {
+      "id": "food-outage-freezer",
+      "title": "Frozen food after a power outage",
+      "terms": [
+        "freezer outage food",
+        "power outage",
+        "frozen food",
+        "thawed food outage",
+        "frozen food power cut",
+        "freezer outage"
+      ],
+      "text": "A closed full freezer may keep food cold for about 48 hours, or about 24 hours if half-full. Food that still has ice crystals or is at 40°F (4°C) or below can generally be refrozen or cooked; discard perishables that have been above 40°F (4°C) for 2 hours or more. Check the current FoodSafety.gov chart for the item and conditions; do not taste-test.",
+      "source": "FoodSafety.gov · Food Safety in a Disaster or Emergency",
+      "url": "https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. food-safety guidance; follow local public-health advice",
+      "risk": "high"
+    },
+    {
+      "id": "food-flood-contact",
+      "title": "Food exposed to floodwater",
+      "terms": [
+        "food floodwater",
+        "flooded food",
+        "food contaminated flood",
+        "food touched by floodwater"
+      ],
+      "text": "Do not eat food that has touched floodwater or stormwater. Discard food in damaged, unsealed, or contaminated packaging according to local public-health guidance. Do not rely on smell, appearance, rinsing, or cooking to make floodwater-exposed food safe.",
+      "source": "FoodSafety.gov · Food Safety in a Disaster or Emergency",
+      "url": "https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General food-safety principle; consult local public-health authorities for cleanup/disposal",
+      "risk": "high"
+    },
+    {
+      "id": "food-emergency-supply",
+      "title": "Plan emergency food for utility loss",
+      "terms": [
+        "emergency food supply",
+        "food without cooking",
+        "outage food plan",
+        "cannot cook"
+      ],
+      "text": "Plan shelf-stable foods that need little or no cooking, water, or refrigeration, and account for infants, special diets, and pets. Store food above likely floodwater. Choose supplies that fit the household and local public-health advice; this passage is not an individual nutrition plan.",
+      "source": "FoodSafety.gov · Food Safety in a Disaster or Emergency",
+      "url": "https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General planning; account for individual medical and dietary needs",
+      "risk": "moderate"
+    },
+    {
+      "id": "food-hand-hygiene",
+      "title": "Hand hygiene before food preparation",
+      "terms": [
+        "prepare food emergency",
+        "food hygiene disaster",
+        "wash before cooking",
+        "wash before cooking"
+      ],
+      "text": "Wash hands with soap and safe water before preparing or eating food and after toilet use or cleanup. If local authorities say tap water is unsafe, use bottled, boiled, or treated water for food preparation and follow the advisory. Sanitizer is not a substitute when hands are visibly dirty or chemically contaminated.",
+      "source": "CDC · Prevent Diarrheal Illness After a Disaster",
+      "url": "https://www.cdc.gov/water-emergency/safety/",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "General; follow local water and food-safety advisories",
+      "risk": "moderate"
+    },
+    {
+      "id": "food-safe-temperatures",
+      "title": "Cook food to verified safe temperatures",
+      "terms": [
+        "safe cooking temperature",
+        "food thermometer",
+        "undercooked meat"
+      ],
+      "text": "Use a food thermometer and the current USDA safe-temperature chart for the specific food. Color, smell, or cooking time alone cannot reliably confirm safe internal temperature. If a thermometer is unavailable, choose ready-to-eat food rather than guessing about high-risk meat or seafood.",
+      "source": "USDA FSIS · Safe Minimum Internal Temperature Chart",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "U.S. USDA chart; food-safety temperature guidance may vary by jurisdiction",
+      "risk": "moderate"
+    },
+    {
+      "id": "food-separate",
+      "title": "Separate raw meat",
+      "terms": [
+        "separate raw meat"
+      ],
+      "text": "Keep raw meat and its juices away from ready-to-eat food. Use a separate cutting board or wash it with hot soapy water before using it again.",
+      "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "source": "FoodSafety.gov",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    },
+    {
+      "id": "food-thaw",
+      "title": "Thaw frozen meat",
+      "terms": [
+        "thaw frozen meat"
+      ],
+      "text": "Thaw frozen meat in the refrigerator, in cold water in a leakproof bag, or in the microwave. Cook immediately after cold-water or microwave thawing. Do not thaw meat on the counter.",
+      "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "source": "FoodSafety.gov",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    },
+    {
+      "id": "food-leftovers",
+      "title": "Refrigerate leftovers",
+      "terms": [
+        "refrigerate leftovers"
+      ],
+      "text": "Refrigerate leftovers within 2 hours, or within 1 hour above 90 F (32 C). Divide large portions into shallow containers so they cool faster.",
+      "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "source": "FoodSafety.gov",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    },
+    {
+      "id": "food-reheat",
+      "title": "Reheat leftovers",
+      "terms": [
+        "reheat leftovers"
+      ],
+      "text": "Use a food thermometer to check that leftovers reach 165 F (74 C) throughout. In the microwave, follow standing-time directions and check more than one spot for cold areas.",
+      "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+      "source": "FoodSafety.gov",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    },
+    {
+      "id": "water-storage",
+      "title": "Store drinking water",
+      "terms": [
+        "store drinking water"
+      ],
+      "text": "Use a clean food-grade container with a tight lid. Keep it cool and away from chemicals. Never reuse a container that held fuel, pesticides, or other toxic substances.",
+      "url": "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html",
+      "source": "CDC",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    },
+    {
+      "id": "sanitation-teeth",
+      "title": "Brush teeth during a water advisory",
+      "terms": [
+        "brush teeth during a water advisory"
+      ],
+      "text": "If tap water is unsafe, use bottled water or water made safe according to local health instructions for brushing your teeth. Keep unsafe tap water out of your mouth.",
+      "url": "https://www.cdc.gov/water-emergency/about/",
+      "source": "CDC",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    },
+    {
+      "id": "water-nearby-sources",
+      "title": "Finding drinking water in an emergency",
+      "terms": [
+        "water nearby",
+        "nearby water",
+        "water near me",
+        "find water",
+        "find drinking water",
+        "where to look for water"
+      ],
+      "text": "ARK does not know what water sources are near you. Look first for sealed bottled water or a distribution point announced by local officials. If you have no safe supply, springs, streams and collected rainwater are possible sources, but treat the water before drinking. Never use water you suspect contains fuel or toxic chemicals. Boiling does not remove those contaminants.",
+      "source": "CDC",
+      "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html",
+      "reviewedAt": "2026-12-09",
+      "jurisdiction": "US guidance",
+      "risk": "emergency"
+    }
+  ]
+}

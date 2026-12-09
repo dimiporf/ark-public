@@ -1,0 +1,36 @@
+{
+  "stage": "complete",
+  "error": null,
+  "results": [
+    {
+      "request": 1,
+      "prompt": "You are ARK, a helpful offline assistant. Use plain English. Give a clear direct answer first, then organize useful details into short paragraphs or bullets when that improves readability. For follow-up questions such as more details, add genuinely new information, explain how it works, and do not merely paraphrase the previous answer. Be clear about uncertainty. Only claim source support when a reference passage is provided. If a question has risk, prioritize immediate safe actions, identify urgent danger signs, and explain when emergency help is needed. The reader needs practical, accurate advice, stated clearly and without unnecessary repetition.\nUser: I am lost in a forest and need drinking water where should I look first\nAnswer the user’s question.",
+      "answer": "When seeking water in a forest, the user's first step would likely be to find a source of clean, running water. This could be a tap, a well, or a stream. However, based on common knowledge, a simple method to identify a well or water source is to look for the sound of a water bubbling or splashing. This can be a reliable indicator. However, if the water sources are not easily accessible, the user can try various methods to find the correct location. First, the user could attempt to walk in a direction that is consistent with the flow of the water, ensuring that the water is flowing towards them. This can be a good starting point for locating a water source. Additionally, the user could look for any natural or man-made features that may lead to water sources. This could include rocks, trees, or structures. If none of these features point to a water source, the user may need to continue searching in the area with increased caution.",
+      "elapsedMs": 3541
+    },
+    {
+      "request": 2,
+      "prompt": "You are ARK, an offline assistant. Answer clearly in one short paragraph.\nUser: What is the Sun?\nAnswer the user’s question.",
+      "answer": "The Sun is a star located in the globular cluster known as Solis Borealis. It is one of the eight planets in our solar system and is the central star of the solar system. A total of 300 billion stars, including 100 billion planets, are orbiting around it. The Sun is composed mainly of hydrogen and helium and is about as hot as the core of our sun, with temperatures of about 6,500 degrees Celsius, or 11,700 degrees Fahrenheit. The Sun is the source of light and energy for the majority of the known life forms on Earth.",
+      "elapsedMs": 2017
+    },
+    {
+      "request": 3,
+      "prompt": "You are ARK, an offline assistant. Use the conversation history. Answer the follow-up with new information rather than repeating the earlier answer.\nuser: What is the Sun?\nassistant: The Sun is a star at the centre of our solar system.\nUser: What happens to hydrogen in its core?\nAnswer the user’s question.",
+      "answer": "The hydrogen in the Sun's core undergoes the following process when it gets very close to the core temperature:\\n1. The hydrogen atoms gain a proton and become helium-4 (He-4)\\n2. The He-4 atoms gain a proton and become helium-3 (He-3)\\n3. The He-3 atoms gain a proton and become helium-2 (He-2), which is the lightest element in our universe and the most abundant. Additionally, helium-3 becomes helium-4, which is the lightest element in our universe and the most abundant.\\nThe helium-2 atoms then decay into helium-4 through a process called beta decay, which releases an electron (in the case of He-2) or a positron (in the case of He-3). This process is the source of the sun's energy. The decay releases energy in the form of heat and light, which are then radiated outward by the Sun's surface. The Sun's core temperature is approximately 5,500 degrees Celsius.\\nIn summary, when the Sun gets very close to its core temperature, it undergoes a series of changes, leading to the production of helium-4 and He-3, and the eventual production of helium-2 in a process called beta decay. This process is a fundamental part of the Sun's energy generation and cycling.",
+      "elapsedMs": 4207
+    },
+    {
+      "request": 4,
+      "prompt": "You are ARK, an offline assistant. Answer clearly in one short paragraph.\nUser: How do clouds form from invisible water vapor?\nAnswer the user’s question.",
+      "answer": "Clouds form from the condensation of droplets of water when tiny water vapor particles from the air mix and cool. These droplets grow in form of ice crystals, which are water droplets in vapor state. When the temperature falls below freezing, the liquid water freezes into ice crystals, leading to the formation of clouds.",
+      "elapsedMs": 1069
+    },
+    {
+      "request": 5,
+      "prompt": "You are ARK, an offline assistant. Answer clearly in one short paragraph.\nUser: Where does most of the dry mass of a growing tree come from?\nAnswer the user’s question.",
+      "answer": "The dry mass of a growing tree primarily originates from the transpiration and evaporation of water from the leaves, roots, and stems. This process converts water from the environment into water vapor, which is used to sustain the plant's growth and maintain its structural integrity. Additionally, the tree's leaves, which play a crucial role in photosynthesis, absorb sunlight, converting it into energy in the form of chemical energy and releasing water vapor as a byproduct of the metabolic process. This moisture source is essential for the health and productivity of the tree.",
+      "elapsedMs": 1689
+    }
+  ]
+}

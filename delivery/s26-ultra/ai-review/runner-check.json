@@ -1,0 +1,15 @@
+{
+  "complete": false,
+  "chain": 1,
+  "turn": 1,
+  "error": null,
+  "results": [
+    {
+      "sequence": "Survival 1 — finding and treating water",
+      "turn": 1,
+      "question": "I am lost in a forest and need drinking water where should I look first",
+      "answer": "When entering a forest and seeking for drinking water, the first crucial step is to assess your current location. Given that you are in a forest, navigating through the dense",
+      "elapsedMs": 1105
+    }
+  ]
+}

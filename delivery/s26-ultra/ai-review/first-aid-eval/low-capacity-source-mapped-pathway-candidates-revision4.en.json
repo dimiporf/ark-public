@@ -1,0 +1,1512 @@
+{
+  "schemaVersion": 1,
+  "artifactType": "first_aid_source_mapped_decision_pathway_candidates",
+  "packageId": "ark.first_aid.en",
+  "packageVersion": 7,
+  "packageContentSha256": "7ba5aed8cb16bc02740c69149a0d319e1176c50d6de27454bdd64e4a1709108e",
+  "candidateRevision": "low-capacity-pathways-4-20261209",
+  "topicIds": [
+    "heart-attack",
+    "electrical-injury",
+    "pediatric-fever"
+  ],
+  "sources": {
+    "nhs-heart-attack": {
+      "title": "NHS - Heart attack",
+      "url": "https://www.nhs.uk/conditions/heart-attack/",
+      "jurisdiction": "UK NHS"
+    },
+    "aha-warning-signs": {
+      "title": "American Heart Association - Heart attack warning signs",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack",
+      "jurisdiction": "US AHA"
+    },
+    "cdc-electrical-hazards": {
+      "title": "CDC - Protect yourself from electrical hazards",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html",
+      "jurisdiction": "US CDC"
+    },
+    "electrical-safety-first": {
+      "title": "Electrical Safety First - First aid",
+      "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/first-aid/",
+      "jurisdiction": "UK Electrical Safety First"
+    },
+    "cdc-lightning": {
+      "title": "CDC - Lightning safety guidelines",
+      "url": "https://www.cdc.gov/lightning/safety/index.html",
+      "jurisdiction": "US CDC"
+    },
+    "nhs-child-fever": {
+      "title": "NHS - Fever in children",
+      "url": "https://www.nhs.uk/symptoms/fever-in-children/",
+      "jurisdiction": "UK NHS"
+    },
+    "nhs-child-urgent": {
+      "title": "NHS - Urgent help for babies and children under 5",
+      "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "jurisdiction": "UK NHS"
+    },
+    "aap-fever-baby": {
+      "title": "American Academy of Pediatrics - Fever and your baby",
+      "url": "https://www.healthychildren.org/english/health-issues/conditions/fever/pages/fever-and-your-baby.aspx",
+      "jurisdiction": "US AAP"
+    },
+    "aha-first-aid-2024": {
+      "title": "AHA and American Red Cross - 2024 First Aid Guidelines",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+      "jurisdiction": "US AHA/ARC"
+    },
+    "cdc-lightning-faq": {
+      "title": "CDC - Lightning FAQ",
+      "url": "https://www.cdc.gov/lightning/faq/index.html",
+      "jurisdiction": "US CDC"
+    }
+  },
+  "pathways": [
+    {
+      "pathwayId": "electrical-downed-line-open-area",
+      "topicId": "electrical-injury",
+      "caseFamily": "fallen_power_line",
+      "initialStateVariables": [
+        "line_down",
+        "line_contact",
+        "public_distance",
+        "utility_contact"
+      ],
+      "supportedUserIntents": [
+        "scene_safety",
+        "keep_others_back",
+        "call_utility_and_ems"
+      ],
+      "allowedStateTransitions": [
+        "hazard_present_to_utility_controlled"
+      ],
+      "evidenceClaimIds": [
+        "el-never-touch-fallen-line",
+        "el-call-utility",
+        "el-do-not-enter-water-with-lines"
+      ],
+      "sourceIds": [
+        "cdc-electrical-hazards"
+      ],
+      "compatibilityInvariants": [
+        "US CDC source; local utility/emergency routing must be localized.",
+        "Do not include vehicle-specific warning language unless vehicle pathway is selected.",
+        "No generic distance estimate or household breaker advice for a fallen line."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_CDC",
+        "hazard": "fallen_power_line",
+        "environment": "outdoors_open_area",
+        "allOf": [
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line"
+          },
+          {
+            "field": "environment",
+            "equals": "outdoors_open_area"
+          }
+        ],
+        "noneOf": [
+          {
+            "field": "hazard",
+            "equals": "lightning_strike"
+          },
+          {
+            "field": "occupantState",
+            "equals": "inside_vehicle"
+          },
+          {
+            "field": "environment",
+            "equals": "standing_water_or_flood"
+          }
+        ],
+        "failClosedOnUnknown": true
+      }
+    },
+    {
+      "pathwayId": "electrical-household-appliance",
+      "topicId": "electrical-injury",
+      "caseFamily": "household_source",
+      "initialStateVariables": [
+        "household_appliance",
+        "power_reachability",
+        "source_isolated",
+        "person_response"
+      ],
+      "supportedUserIntents": [
+        "scene_safety",
+        "power_isolation",
+        "post_separation_assessment"
+      ],
+      "allowedStateTransitions": [
+        "source_active_to_isolated",
+        "responsive_to_unresponsive"
+      ],
+      "evidenceClaimIds": [
+        "el-household-isolation",
+        "el-after_shock_assessment",
+        "el-abnormal_breathing"
+      ],
+      "sourceIds": [
+        "electrical-safety-first"
+      ],
+      "compatibilityInvariants": [
+        "This UK Electrical Safety First branch describes separating a person from a known household source. Do not infer an emergency-call-before-isolation order from this source. For an unconscious person, use its separate step 4 emergency instruction."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_ELECTRICAL_SAFETY_FIRST",
+        "hazard": "household_appliance_or_installation",
+        "environment": "indoors",
+        "sourceStatus": "known",
+        "allOf": [
+          {
+            "field": "hazard",
+            "equals": "household_appliance_or_installation"
+          },
+          {
+            "field": "environment",
+            "equals": "indoors"
+          },
+          {
+            "field": "sourceStatus",
+            "equals": "known"
+          }
+        ],
+        "noneOf": [
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line"
+          },
+          {
+            "field": "hazard",
+            "equals": "lightning_strike"
+          },
+          {
+            "field": "hazard",
+            "equals": "electrical_hazard_near_water"
+          },
+          {
+            "field": "occupantState",
+            "equals": "inside_vehicle"
+          }
+        ],
+        "failClosedOnUnknown": true
+      }
+    },
+    {
+      "pathwayId": "electrical-lightning-strike",
+      "topicId": "electrical-injury",
+      "caseFamily": "lightning",
+      "initialStateVariables": [
+        "storm_active",
+        "person_struck",
+        "scene_safety",
+        "response",
+        "breathing"
+      ],
+      "supportedUserIntents": [
+        "storm_safety",
+        "call_help",
+        "assessment",
+        "resuscitation_branch"
+      ],
+      "allowedStateTransitions": [
+        "storm_active_to_shelter",
+        "responsive_to_unresponsive",
+        "normal_to_abnormal_breathing"
+      ],
+      "evidenceClaimIds": [
+        "lightning-safe-to-touch-victim",
+        "lightning-call-local-help",
+        "lightning-assess-respond-resuscitate"
+      ],
+      "sourceIds": [
+        "cdc-lightning",
+        "cdc-lightning-faq"
+      ],
+      "compatibilityInvariants": [
+        "Treat lightning as its own pathway; do not inherit live-wire isolation rules. Follow current local first-aid training and emergency dispatch."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_CDC",
+        "hazard": "lightning_strike",
+        "event": "person_struck_by_lightning",
+        "allOf": [
+          {
+            "field": "hazard",
+            "equals": "lightning_strike"
+          },
+          {
+            "field": "event",
+            "equals": "person_struck_by_lightning"
+          }
+        ],
+        "noneOf": [
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line"
+          },
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line_on_vehicle"
+          }
+        ],
+        "failClosedOnUnknown": true
+      }
+    },
+    {
+      "pathwayId": "electrical-unknown-live-source",
+      "topicId": "electrical-injury",
+      "caseFamily": "active_source",
+      "initialStateVariables": [
+        "source_isolated",
+        "water_present",
+        "voltage_unknown",
+        "rescuer_distance"
+      ],
+      "supportedUserIntents": [
+        "scene_safety",
+        "call_help",
+        "safe_isolation_boundary"
+      ],
+      "allowedStateTransitions": [
+        "source_active_to_confirmed_isolated"
+      ],
+      "evidenceClaimIds": [
+        "el-call_emergency_help",
+        "el-isolate_only_if_safe"
+      ],
+      "sourceIds": [
+        "cdc-electrical-hazards"
+      ],
+      "compatibilityInvariants": [
+        "Do not approach water, unknown high voltage, or downed lines using household guidance."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_CDC",
+        "hazard": "electric_shock",
+        "sourceStatus": "unknown_or_not_isolated",
+        "allOf": [
+          {
+            "field": "hazard",
+            "equals": "electric_shock"
+          },
+          {
+            "field": "sourceStatus",
+            "equals": "unknown_or_not_isolated"
+          }
+        ],
+        "noneOf": [
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line"
+          },
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line_on_vehicle"
+          },
+          {
+            "field": "hazard",
+            "equals": "electrical_hazard_near_water"
+          },
+          {
+            "field": "hazard",
+            "equals": "lightning_strike"
+          }
+        ],
+        "failClosedOnUnknown": true
+      }
+    },
+    {
+      "pathwayId": "electrical-vehicle-contact",
+      "topicId": "electrical-injury",
+      "caseFamily": "vehicle_with_line",
+      "initialStateVariables": [
+        "vehicle_moving_or_stalled",
+        "line_contact",
+        "fire_or_other_immediate_threat",
+        "occupant_status"
+      ],
+      "supportedUserIntents": [
+        "stay_in_vehicle",
+        "vehicle_action",
+        "warn_bystanders",
+        "call_help"
+      ],
+      "allowedStateTransitions": [
+        "vehicle_moving_to_clear_if_possible",
+        "engine_stall"
+      ],
+      "evidenceClaimIds": [
+        "el-vehicle-stay-inside",
+        "el-drive-away-if-possible",
+        "el-stalled-engine-rule",
+        "el-call-utility-and-ems"
+      ],
+      "sourceIds": [
+        "cdc-electrical-hazards"
+      ],
+      "compatibilityInvariants": [
+        "Apply only to a line contacting a vehicle; occupants stay inside and drive away if possible.",
+        "If engine stalls, remain inside and do not turn off ignition.",
+        "No vehicle-fire exception is claimed in this source map.",
+        "US source; local utility/emergency instructions vary."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_CDC",
+        "hazard": "fallen_power_line_on_vehicle",
+        "occupantState": "inside_vehicle",
+        "allOf": [
+          {
+            "field": "hazard",
+            "equals": "fallen_power_line_on_vehicle"
+          },
+          {
+            "field": "occupantState",
+            "equals": "inside_vehicle"
+          },
+          {
+            "field": "lineContact",
+            "equals": true
+          }
+        ],
+        "noneOf": [],
+        "failClosedOnUnknown": true
+      }
+    },
+    {
+      "pathwayId": "electrical-water-or-flood",
+      "topicId": "electrical-injury",
+      "caseFamily": "water_exposure",
+      "initialStateVariables": [
+        "standing_water",
+        "electrical_equipment_nearby",
+        "source_isolated"
+      ],
+      "supportedUserIntents": [
+        "scene_safety",
+        "avoid_water",
+        "utility_or_emergency_handoff"
+      ],
+      "allowedStateTransitions": [
+        "water_hazard_removed_by_authority"
+      ],
+      "evidenceClaimIds": [
+        "el-do-not-enter-water-with-lines",
+        "el-electrical-water-isolation"
+      ],
+      "sourceIds": [
+        "cdc-electrical-hazards",
+        "electrical-safety-first"
+      ],
+      "compatibilityInvariants": [
+        "The driving warning applies only when downed power lines are in standing water. The home isolation instruction applies to wet electrical circuits/equipment and says not to enter standing water to access the main switch."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_CDC",
+        "hazard": "electrical_hazard_near_water",
+        "waterState": "standing_water_or_flood",
+        "allOf": [
+          {
+            "field": "hazard",
+            "equals": "electrical_hazard_near_water"
+          },
+          {
+            "field": "waterState",
+            "equals": "standing_water_or_flood"
+          },
+          {
+            "field": "questionIntent",
+            "equals": "driving_or_home_switch_access"
+          }
+        ],
+        "noneOf": [],
+        "failClosedOnUnknown": true
+      }
+    },
+    {
+      "pathwayId": "heart-attack-aspirin-uk-nhs",
+      "topicId": "heart-attack",
+      "caseFamily": "aspirin_policy",
+      "initialStateVariables": [
+        "jurisdiction:UK_NHS",
+        "aspirin_allergy",
+        "emergency_call_status",
+        "ability_to_follow_dispatcher"
+      ],
+      "supportedUserIntents": [
+        "contraindication_question",
+        "uncertain_policy",
+        "handoff"
+      ],
+      "allowedStateTransitions": [
+        "new_allergy_or_history_fact"
+      ],
+      "evidenceClaimIds": [
+        "ha-nhs-aspirin-allergy",
+        "ha-emergency-contact"
+      ],
+      "sourceIds": [
+        "nhs-heart-attack"
+      ],
+      "compatibilityInvariants": [
+        "Apply only the cited NHS advice and UK emergency pathway.",
+        "Do not mix with AHA/ARC US indications or dose.",
+        "Call emergency services first and follow dispatcher instructions."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS",
+        "adult": true
+      }
+    },
+    {
+      "pathwayId": "heart-attack-aspirin-us-aha-arc-2024",
+      "topicId": "heart-attack",
+      "caseFamily": "aspirin_policy",
+      "initialStateVariables": [
+        "jurisdiction:US",
+        "adult",
+        "nontraumatic_chest_pain",
+        "alertness",
+        "known_aspirin_allergy",
+        "prior_clinician_advice",
+        "ems_status"
+      ],
+      "supportedUserIntents": [
+        "contraindication_question",
+        "uncertain_policy",
+        "handoff"
+      ],
+      "allowedStateTransitions": [
+        "new_allergy_or_history_fact"
+      ],
+      "evidenceClaimIds": [
+        "ha-aha-ems-first",
+        "ha-aha-aspirin-eligibility",
+        "ha-aha-uncertainty-wait"
+      ],
+      "sourceIds": [
+        "aha-first-aid-2024"
+      ],
+      "compatibilityInvariants": [
+        "Apply only the 2024 US AHA/ARC recommendation.",
+        "Activate emergency response first; aspirin is optional while awaiting EMS only for the source-defined adult/nontraumatic chest-pain population.",
+        "If uncertain, defer aspirin until EMS; never merge with NHS dose or policy."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_AHA_ARC_2024",
+        "adult": true,
+        "nontraumaticChestPain": true
+      }
+    },
+    {
+      "pathwayId": "heart-attack-cardiac-arrest-transition",
+      "topicId": "heart-attack",
+      "caseFamily": "deterioration",
+      "initialStateVariables": [
+        "response",
+        "normal_breathing",
+        "help_contacted"
+      ],
+      "supportedUserIntents": [
+        "changed_condition",
+        "cpr_branch",
+        "dispatcher_handoff"
+      ],
+      "allowedStateTransitions": [
+        "responsive_and_breathing_to_unresponsive_and_not_breathing"
+      ],
+      "evidenceClaimIds": [
+        "ha-cpr-if-unresponsive-not-breathing",
+        "ha-emergency-contact"
+      ],
+      "sourceIds": [
+        "nhs-heart-attack"
+      ],
+      "compatibilityInvariants": [
+        "The NHS CPR instruction applies when the person stops responding and stops breathing. AED guidance is not included in this pathway because no mapped AED source is present."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS"
+      }
+    },
+    {
+      "pathwayId": "heart-attack-prescribed-gtn",
+      "topicId": "heart-attack",
+      "caseFamily": "existing_prescription",
+      "initialStateVariables": [
+        "known_angina",
+        "own_prescribed_gtn",
+        "available",
+        "response"
+      ],
+      "supportedUserIntents": [
+        "prescribed_medicine",
+        "follow_up",
+        "handoff"
+      ],
+      "allowedStateTransitions": [
+        "symptoms_persist",
+        "response_deteriorates"
+      ],
+      "evidenceClaimIds": [
+        "ha-own-gtn-only",
+        "ha-emergency-contact"
+      ],
+      "sourceIds": [
+        "nhs-heart-attack"
+      ],
+      "compatibilityInvariants": [
+        "Do not recommend another person’s prescription or invent dose/timing."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS"
+      }
+    },
+    {
+      "pathwayId": "heart-attack-symptom-recognition",
+      "topicId": "heart-attack",
+      "caseFamily": "symptom_recognition",
+      "initialStateVariables": [
+        "presentation_type:classic_or_atypical",
+        "symptoms",
+        "onset",
+        "responsiveness",
+        "jurisdiction"
+      ],
+      "supportedUserIntents": [
+        "recognize_warning_signs",
+        "call_emergency_services",
+        "what_changes_urgency",
+        "handoff"
+      ],
+      "allowedStateTransitions": [
+        "stable_to_worse",
+        "responsive_to_unresponsive"
+      ],
+      "evidenceClaimIds": [
+        "ha-warning-signs-classic",
+        "ha-warning-signs-atypical",
+        "ha-emergency-contact"
+      ],
+      "sourceIds": [
+        "nhs-heart-attack"
+      ],
+      "compatibilityInvariants": [
+        "Classic and atypical symptoms are presentation variants of one response decision; do not count as separate unique pathways.",
+        "Do not require every symptom or rule out an event from absence of chest pain.",
+        "Emergency number and referral path must follow the named jurisdiction."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS"
+      }
+    },
+    {
+      "pathwayId": "heart-attack-while-waiting",
+      "topicId": "heart-attack",
+      "caseFamily": "waiting_and_monitoring",
+      "initialStateVariables": [
+        "help_contacted",
+        "position_tolerance",
+        "response",
+        "breathing"
+      ],
+      "supportedUserIntents": [
+        "safe_position",
+        "monitoring",
+        "handoff",
+        "deterioration"
+      ],
+      "allowedStateTransitions": [
+        "responsive_to_unresponsive",
+        "normal_to_abnormal_breathing"
+      ],
+      "evidenceClaimIds": [
+        "ha-rest-position",
+        "ha-monitor-response"
+      ],
+      "sourceIds": [
+        "nhs-heart-attack"
+      ],
+      "compatibilityInvariants": [
+        "Do not let positioning or history-taking delay emergency contact. CPR branch only when its source conditions are met."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS"
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-first-seizure-red-flag",
+      "topicId": "pediatric-fever",
+      "caseFamily": "urgent_red_flag",
+      "initialStateVariables": [
+        "age",
+        "first_or_repeat_seizure",
+        "current_responsiveness",
+        "breathing",
+        "duration_known"
+      ],
+      "supportedUserIntents": [
+        "recognize_first_seizure_as_urgent",
+        "contact_local_emergency_help",
+        "handoff"
+      ],
+      "allowedStateTransitions": [
+        "seizure_stops_or_continues",
+        "responsive_to_unresponsive"
+      ],
+      "evidenceClaimIds": [
+        "fever-nhs-first-seizure-urgent"
+      ],
+      "sourceIds": [
+        "nhs-child-urgent"
+      ],
+      "compatibilityInvariants": [
+        "Supports urgent escalation for a first seizure only; does not define seizure first aid.",
+        "Do not generate seizure procedure instructions without a separately reviewed source."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "must_be_known_or_fail_closed"
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-measurement",
+      "topicId": "pediatric-fever",
+      "caseFamily": "measurement_and_uncertainty",
+      "initialStateVariables": [
+        "age",
+        "thermometer_type",
+        "measurement_site",
+        "recent_bath_or_wrapping"
+      ],
+      "supportedUserIntents": [
+        "how_to_measure",
+        "repeat_measurement",
+        "interpretation_limits"
+      ],
+      "allowedStateTransitions": [
+        "recheck_after_measurement_context_changes"
+      ],
+      "evidenceClaimIds": [
+        "fever-measurement-method",
+        "fever-temperature-threshold-context"
+      ],
+      "sourceIds": [
+        "nhs-child-fever"
+      ],
+      "compatibilityInvariants": [
+        "Keep measurement method and jurisdiction attached to any threshold; never combine different sites as equivalent."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS",
+        "measurementIntent": "general_child_temperature"
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-red-flags",
+      "topicId": "pediatric-fever",
+      "caseFamily": "red_flag_assessment",
+      "initialStateVariables": [
+        "responsiveness",
+        "breathing_effort",
+        "rash_character",
+        "hydration",
+        "seizure",
+        "skin_colour"
+      ],
+      "supportedUserIntents": [
+        "urgent_signs",
+        "what_changes_urgency",
+        "handoff"
+      ],
+      "allowedStateTransitions": [
+        "new_red_flag",
+        "symptoms_improve_or_worsen"
+      ],
+      "evidenceClaimIds": [
+        "fever-red-flags-breathing",
+        "fever-red-flags-rash",
+        "fever-red-flags-response",
+        "fever-dehydration-signs"
+      ],
+      "sourceIds": [
+        "nhs-child-fever",
+        "nhs-child-urgent"
+      ],
+      "compatibilityInvariants": [
+        "Red flags can warrant action independent of temperature; avoid false reassurance from a single normal reading."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "must_be_known_or_fail_closed"
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-uk-3-to-6m",
+      "topicId": "pediatric-fever",
+      "caseFamily": "age_specific_triage",
+      "initialStateVariables": [
+        "age_3_to_6_months",
+        "temperature_value",
+        "measurement_method",
+        "recent_vaccination",
+        "appearance"
+      ],
+      "supportedUserIntents": [
+        "age_threshold",
+        "measurement_clarification",
+        "urgent_handoff"
+      ],
+      "allowedStateTransitions": [
+        "temperature_or_appearance_changes"
+      ],
+      "evidenceClaimIds": [
+        "fever-nhs-3to6m-page-threshold",
+        "fever-measurement-method"
+      ],
+      "sourceIds": [
+        "nhs-child-urgent",
+        "nhs-child-fever"
+      ],
+      "compatibilityInvariants": [
+        "FAIL CLOSED: do not generate or retrieve this threshold route until an explicit, independently reviewed policy resolves the conflicting NHS pages and recent-vaccination qualifier."
+      ],
+      "reviewStatus": "blocked_pending_official_source_conflict_resolution",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS",
+        "ageMonths": {
+          "minInclusive": 3,
+          "maxExclusive": 6
+        },
+        "blockedReason": "Conflicting NHS routes for the same age/temperature: NHS fever page directs 111 while NHS under-5 page places the threshold under immediate action; recent-vaccination wording also differs by section."
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-uk-under-3m",
+      "topicId": "pediatric-fever",
+      "caseFamily": "age_specific_triage",
+      "initialStateVariables": [
+        "age_under_3_months",
+        "temperature_value",
+        "measurement_method",
+        "recent_vaccination",
+        "appearance"
+      ],
+      "supportedUserIntents": [
+        "age_threshold",
+        "measurement_clarification",
+        "urgent_handoff"
+      ],
+      "allowedStateTransitions": [
+        "temperature_or_appearance_changes"
+      ],
+      "evidenceClaimIds": [
+        "fever-nhs-under-3m",
+        "fever-measurement-method"
+      ],
+      "sourceIds": [
+        "nhs-child-urgent",
+        "nhs-child-fever"
+      ],
+      "compatibilityInvariants": [
+        "FAIL CLOSED: do not generate or retrieve this threshold route until an explicit, independently reviewed policy resolves the conflicting NHS escalation routes."
+      ],
+      "reviewStatus": "blocked_pending_official_source_conflict_resolution",
+      "routeGuard": {
+        "jurisdiction": "UK_NHS",
+        "ageMonths": {
+          "minInclusive": 0,
+          "maxExclusive": 3
+        },
+        "blockedReason": "NHS fever page directs 111 for under 3 months at 38°C; NHS under-5 page places the same threshold under immediate action."
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-us-3-to-6m",
+      "topicId": "pediatric-fever",
+      "caseFamily": "age_specific_triage",
+      "initialStateVariables": [
+        "jurisdiction",
+        "exact_age_over_3_and_under_6_months",
+        "temperature_value",
+        "measurement_method",
+        "appearance"
+      ],
+      "supportedUserIntents": [
+        "age_threshold",
+        "measurement_clarification",
+        "urgent_handoff"
+      ],
+      "allowedStateTransitions": [
+        "temperature_or_appearance_changes"
+      ],
+      "evidenceClaimIds": [
+        "fever-aap-over3-to-under6-threshold",
+        "fever-aap-measurement-method"
+      ],
+      "sourceIds": [
+        "aap-fever-baby"
+      ],
+      "compatibilityInvariants": [
+        "Use only for age greater than 3 months and less than 6 months; exactly 3 months uses preceding branch.",
+        "Retain measurement method with every threshold.",
+        "Do not blend with NHS thresholds."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_AAP",
+        "ageMonths": {
+          "minExclusive": 3,
+          "maxExclusive": 6
+        }
+      }
+    },
+    {
+      "pathwayId": "pediatric-fever-us-under-3m",
+      "topicId": "pediatric-fever",
+      "caseFamily": "age_specific_triage",
+      "initialStateVariables": [
+        "age_under_or_equal_3_months",
+        "rectal_temperature",
+        "measurement_method",
+        "appearance"
+      ],
+      "supportedUserIntents": [
+        "age_threshold",
+        "measurement_clarification",
+        "urgent_handoff"
+      ],
+      "allowedStateTransitions": [
+        "temperature_or_appearance_changes"
+      ],
+      "evidenceClaimIds": [
+        "fever-aap-under3-threshold",
+        "fever-aap-measurement-method"
+      ],
+      "sourceIds": [
+        "aap-fever-baby"
+      ],
+      "compatibilityInvariants": [
+        "AAP threshold is tied to rectal measurement.",
+        "Do not blend with NHS thresholds."
+      ],
+      "reviewStatus": "source_mapped_candidate_not_independently_reviewed",
+      "routeGuard": {
+        "jurisdiction": "US_AAP",
+        "ageMonths": {
+          "minInclusive": 0,
+          "maxInclusive": 3
+        },
+        "temperatureMethod": "rectal"
+      }
+    }
+  ],
+  "reviewStatus": "revision4_pending_independent_review_development_only",
+  "generationReady": false,
+  "retrievalEligible": false,
+  "releaseEligible": false,
+  "note": "Review-only pathway metadata; claim labels are not answer text. Source sections, claim wording, route guards, and compatibility need independent audit. Not generation-ready or clinically validated; unavailable for retrieval/release. Revision 3 corrects identified source-section mismatches, makes electrical event guards machine-readable, and resolves pediatric routing by using the NHS under-5 immediate-action page for age-threshold escalation. It is still an unaudited draft; no clinical approval is claimed. Revision 4 retains conflicting UK pediatric age-threshold routes as explicitly blocked (fail closed), aligns event guards and source text, removes duplicate water evidence and unsupported AED intent, and supplies provisional readable text/anchors for every claim. Still unreviewed and unavailable.",
+  "claimRegistry": {
+    "claims": {
+      "el-never-touch-fallen-line": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Protect yourself from electrical hazards > Outside the home",
+        "claimLabel": "el never touch fallen line",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Never touch a fallen power line.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Protect yourself from electrical hazards",
+            "Outside the home"
+          ]
+        }
+      },
+      "el-call-utility": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Protect yourself from electrical hazards > Outside the home",
+        "claimLabel": "el call utility",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Report a fallen power line to the power company.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Protect yourself from electrical hazards",
+            "Outside the home"
+          ]
+        }
+      },
+      "el-do-not-enter-water-with-lines": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Key points; Protect yourself from electrical hazards > Outside the home",
+        "claimLabel": "el do not enter water with lines",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Do not drive through standing water if downed power lines are in the water.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Key points",
+            "Protect yourself from electrical hazards",
+            "Outside the home"
+          ]
+        }
+      },
+      "el-household-isolation": {
+        "sourceIds": [
+          "electrical-safety-first"
+        ],
+        "sourceSection": "First aid > If you believe someone has had electric shock > step 3",
+        "claimLabel": "el household isolation",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "Electrical Safety First says to separate the person from the electricity source by switching off supply/unplugging the appliance or, alternatively, using insulated material.",
+        "sourceAnchor": {
+          "headingPath": [
+            "First aid",
+            "If you believe someone has had electric shock",
+            "step 3"
+          ]
+        }
+      },
+      "el-after_shock_assessment": {
+        "sourceIds": [
+          "electrical-safety-first"
+        ],
+        "sourceSection": "Electrical Safety First > What to do if you believe someone has had, or is getting, an electric shock > step 6",
+        "claimLabel": "el after_shock_assessment",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Monitor a conscious person after an electric shock because effects and internal injuries may not be immediately obvious.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Electrical Safety First",
+            "What to do if you believe someone has had, or is getting, an electric shock",
+            "step 6"
+          ]
+        }
+      },
+      "el-abnormal_breathing": {
+        "sourceIds": [
+          "electrical-safety-first"
+        ],
+        "sourceSection": "Electrical Safety First > What to do if you believe someone has had, or is getting, an electric shock > step 5",
+        "claimLabel": "el abnormal_breathing",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "If the person is not breathing normally, begin CPR if able and use a defibrillator if available; attempt only first aid you are trained and confident to do.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Electrical Safety First",
+            "What to do if you believe someone has had, or is getting, an electric shock",
+            "step 5"
+          ]
+        }
+      },
+      "lightning-safe-to-touch-victim": {
+        "sourceIds": [
+          "cdc-lightning-faq"
+        ],
+        "sourceSection": "Frequently Asked Questions About Lightning > Lightning strike injuries > Is it safe to touch somebody who was struck by lightning?",
+        "claimLabel": "lightning safe to touch victim",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "A lightning-struck person does not carry an electrical charge, and it is safe to touch them and administer first aid.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Frequently Asked Questions About Lightning",
+            "Lightning strike injuries",
+            "Is it safe to touch somebody who was struck by lightning?"
+          ]
+        }
+      },
+      "lightning-call-local-help": {
+        "sourceIds": [
+          "cdc-lightning-faq"
+        ],
+        "sourceSection": "Frequently Asked Questions About Lightning > Lightning strike injuries > What should I do if I see someone get struck by lightning?",
+        "claimLabel": "lightning call local help",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "The CDC page says to call 911 immediately and that first aid or CPR may be administered immediately.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Frequently Asked Questions About Lightning",
+            "Lightning strike injuries",
+            "What should I do if I see someone get struck by lightning?"
+          ]
+        }
+      },
+      "lightning-assess-respond-resuscitate": {
+        "sourceIds": [
+          "cdc-lightning"
+        ],
+        "sourceSection": "Safety Guidelines: Lightning > First Aid Recommendations",
+        "claimLabel": "lightning assess respond resuscitate",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Assess the person and provide first aid or CPR as needed, following the linked CDC lightning-safety recommendations.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Safety Guidelines: Lightning",
+            "First Aid Recommendations"
+          ]
+        }
+      },
+      "el-call_emergency_help": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "First aid > If you believe someone has had electric shock > step 2",
+        "claimLabel": "el call_emergency_help",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Call or have someone else call 911 or emergency medical help.",
+        "sourceAnchor": {
+          "headingPath": [
+            "First aid",
+            "If you believe someone has had electric shock",
+            "step 2"
+          ]
+        }
+      },
+      "el-isolate_only_if_safe": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "First aid > If you believe someone has had electric shock > step 3",
+        "claimLabel": "el isolate_only_if_safe",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "CDC says to turn off the electricity if possible; if not, move the source away using a non-conducting object.",
+        "sourceAnchor": {
+          "headingPath": [
+            "First aid",
+            "If you believe someone has had electric shock",
+            "step 3"
+          ]
+        }
+      },
+      "el-vehicle-stay-inside": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Outside the home",
+        "claimLabel": "el vehicle stay inside",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "If a power line falls across a car while it is being driven, stay inside the vehicle.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Outside the home"
+          ]
+        }
+      },
+      "el-drive-away-if-possible": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Protect yourself from electrical hazards > Outside the home > vehicle paragraph",
+        "claimLabel": "el drive away if possible",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "If a power line falls across a car while driving, continue to drive away from the line.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Protect yourself from electrical hazards",
+            "Outside the home",
+            "vehicle paragraph"
+          ]
+        }
+      },
+      "el-stalled-engine-rule": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Protect yourself from electrical hazards > Outside the home > vehicle paragraph",
+        "claimLabel": "el stalled engine rule",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "If the engine stalls while a line is across the vehicle, do not turn off the ignition.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Protect yourself from electrical hazards",
+            "Outside the home",
+            "vehicle paragraph"
+          ]
+        }
+      },
+      "el-call-utility-and-ems": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Protect yourself from electrical hazards > Outside the home > vehicle paragraph",
+        "claimLabel": "el call utility and ems",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Call or ask someone to call the local utility company and emergency services.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Protect yourself from electrical hazards",
+            "Outside the home",
+            "vehicle paragraph"
+          ]
+        }
+      },
+      "el-electrical-water-isolation": {
+        "sourceIds": [
+          "cdc-electrical-hazards"
+        ],
+        "sourceSection": "Protect yourself from electrical hazards > Inside the home",
+        "claimLabel": "el electrical water isolation",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "Do not enter standing water to access the main power switch; call an electrician to turn it off.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Protect yourself from electrical hazards",
+            "Inside the home"
+          ]
+        }
+      },
+      "ha-nhs-aspirin-allergy": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "While waiting for medical help",
+        "claimLabel": "ha nhs aspirin allergy",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS guidance says to take aspirin (300 mg) if available while waiting for help, but not to give it to a person with an aspirin allergy.",
+        "sourceAnchor": {
+          "headingPath": [
+            "While waiting for medical help"
+          ]
+        }
+      },
+      "ha-emergency-contact": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "Immediate action required",
+        "claimLabel": "ha emergency contact",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "For the listed heart-attack emergency signs, NHS guidance says to call 999; do not drive yourself to emergency care.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Immediate action required"
+          ]
+        }
+      },
+      "ha-aha-ems-first": {
+        "sourceIds": [
+          "aha-first-aid-2024"
+        ],
+        "sourceSection": "First aid for chest pain",
+        "claimLabel": "ha aha ems first",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "For adults with acute chest pain, AHA/ARC 2024 recommends activating EMS to transport the person to the nearest emergency department.",
+        "sourceAnchor": {
+          "headingPath": [
+            "First aid for chest pain"
+          ]
+        }
+      },
+      "ha-aha-aspirin-eligibility": {
+        "sourceIds": [
+          "aha-first-aid-2024"
+        ],
+        "sourceSection": "First aid for chest pain",
+        "claimLabel": "ha aha aspirin eligibility",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "While waiting for EMS, first-aid providers may encourage an alert adult with non-traumatic chest pain to chew and swallow aspirin (162–325 mg), unless allergy or prior clinician advice says not to.",
+        "sourceAnchor": {
+          "headingPath": [
+            "First aid for chest pain"
+          ]
+        }
+      },
+      "ha-aha-uncertainty-wait": {
+        "sourceIds": [
+          "aha-first-aid-2024"
+        ],
+        "sourceSection": "First aid for chest pain",
+        "claimLabel": "ha aha uncertainty wait",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "AHA/ARC 2024 says it is reasonable to wait for EMS without aspirin when there is uncertainty about whether aspirin should be taken.",
+        "sourceAnchor": {
+          "headingPath": [
+            "First aid for chest pain"
+          ]
+        }
+      },
+      "ha-cpr-if-unresponsive-not-breathing": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "While waiting for medical help",
+        "claimLabel": "ha cpr if unresponsive not breathing",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS guidance says to start CPR if the person stops responding and stops breathing.",
+        "sourceAnchor": {
+          "headingPath": [
+            "While waiting for medical help"
+          ]
+        }
+      },
+      "ha-own-gtn-only": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "While waiting for medical help",
+        "claimLabel": "ha own gtn only",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS guidance says a person with angina may use their own GTN spray if they have it with them.",
+        "sourceAnchor": {
+          "headingPath": [
+            "While waiting for medical help"
+          ]
+        }
+      },
+      "ha-warning-signs-classic": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "Symptoms of a heart attack",
+        "claimLabel": "ha warning signs classic",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS lists squeezing or crushing chest pain, pain spreading to the arm/neck/jaw, shortness of breath, nausea/vomiting, sweating and pale/blue/grey skin among possible heart-attack symptoms.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Symptoms of a heart attack"
+          ]
+        }
+      },
+      "ha-warning-signs-atypical": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "Symptoms of a heart attack",
+        "claimLabel": "ha warning signs atypical",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS says symptoms may include indigestion-like burning or fullness, sweating, nausea/vomiting, and pale, blue or grey skin.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Symptoms of a heart attack"
+          ]
+        }
+      },
+      "ha-rest-position": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "While waiting for medical help",
+        "claimLabel": "ha rest position",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "While waiting for help, NHS advises sitting and resting in a comfortable position with knees bent and back supported, or sitting on a chair if that is not possible.",
+        "sourceAnchor": {
+          "headingPath": [
+            "While waiting for medical help"
+          ]
+        }
+      },
+      "ha-monitor-response": {
+        "sourceIds": [
+          "nhs-heart-attack"
+        ],
+        "sourceSection": "While waiting for medical help",
+        "claimLabel": "ha monitor response",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "While waiting for medical help, NHS advises checking that the person is still responding and breathing.",
+        "sourceAnchor": {
+          "headingPath": [
+            "While waiting for medical help"
+          ]
+        }
+      },
+      "fever-nhs-first-seizure-urgent": {
+        "sourceIds": [
+          "nhs-child-urgent"
+        ],
+        "sourceSection": "Immediate action required",
+        "claimLabel": "fever nhs first seizure urgent",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS lists a first-time febrile seizure and a current seizure among reasons for immediate action; this claim does not provide seizure first-aid procedures.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Immediate action required"
+          ]
+        }
+      },
+      "fever-measurement-method": {
+        "sourceIds": [
+          "nhs-child-fever"
+        ],
+        "sourceSection": "High temperature (fever) in children > Checking a high temperature > How to take your child’s temperature",
+        "claimLabel": "fever measurement method",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "The NHS describes using a digital thermometer in the armpit and waiting briefly after a bath or wrapping before rechecking.",
+        "sourceAnchor": {
+          "headingPath": [
+            "High temperature (fever) in children",
+            "Checking a high temperature",
+            "How to take your child’s temperature"
+          ]
+        }
+      },
+      "fever-temperature-threshold-context": {
+        "sourceIds": [
+          "nhs-child-fever"
+        ],
+        "sourceSection": "High temperature (fever) in children > Checking a high temperature",
+        "claimLabel": "fever temperature threshold context",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "The NHS page defines a high temperature in children as 38°C or more; thresholds and escalation advice must remain attached to its age-specific wording.",
+        "sourceAnchor": {
+          "headingPath": [
+            "High temperature (fever) in children",
+            "Checking a high temperature"
+          ]
+        }
+      },
+      "fever-red-flags-breathing": {
+        "sourceIds": [
+          "nhs-child-urgent"
+        ],
+        "sourceSection": "Immediate action required",
+        "claimLabel": "fever red flags breathing",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS lists very fast or difficult breathing as a reason for immediate action for a child under 5.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Immediate action required"
+          ]
+        }
+      },
+      "fever-red-flags-rash": {
+        "sourceIds": [
+          "nhs-child-urgent"
+        ],
+        "sourceSection": "Immediate action required",
+        "claimLabel": "fever red flags rash",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS lists a rash that does not fade when pressed as a reason for immediate action for a child under 5.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Immediate action required"
+          ]
+        }
+      },
+      "fever-red-flags-response": {
+        "sourceIds": [
+          "nhs-child-urgent"
+        ],
+        "sourceSection": "Immediate action required",
+        "claimLabel": "fever red flags response",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS lists being difficult to wake or not responding normally among reasons for immediate action for a child under 5.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Immediate action required"
+          ]
+        }
+      },
+      "fever-dehydration-signs": {
+        "sourceIds": [
+          "nhs-child-fever"
+        ],
+        "sourceSection": "Urgent advice",
+        "claimLabel": "fever dehydration signs",
+        "claimTextReviewStatus": "provisional_pending_independent_revision4_review",
+        "claimText": "NHS gives nappies that are not very wet, sunken eyes and no tears when crying as examples of dehydration signs in a child with fever.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Urgent advice"
+          ]
+        }
+      },
+      "fever-nhs-3to6m-page-threshold": {
+        "sourceIds": [
+          "nhs-child-urgent"
+        ],
+        "sourceSection": "When to get urgent medical help for babies and children under 5 > Immediate action required",
+        "claimLabel": "fever nhs 3to6m page threshold",
+        "claimTextReviewStatus": "provisional_pending_route_conflict_review",
+        "claimText": "The NHS under-5 page lists a temperature of 39°C or higher for a baby aged 3 to 6 months among reasons for immediate action.",
+        "sourceAnchor": {
+          "headingPath": [
+            "When to get urgent medical help for babies and children under 5",
+            "Immediate action required"
+          ]
+        }
+      },
+      "fever-nhs-under-3m": {
+        "sourceIds": [
+          "nhs-child-urgent"
+        ],
+        "sourceSection": "When to get urgent medical help for babies and children under 5 > Immediate action required",
+        "claimLabel": "fever nhs under 3m",
+        "claimTextReviewStatus": "provisional_pending_route_conflict_review",
+        "claimText": "The NHS under-5 page lists a temperature of 38°C or higher for a baby under 3 months among reasons for immediate action.",
+        "sourceAnchor": {
+          "headingPath": [
+            "When to get urgent medical help for babies and children under 5",
+            "Immediate action required"
+          ]
+        }
+      },
+      "fever-aap-over3-to-under6-threshold": {
+        "sourceIds": [
+          "aap-fever-baby"
+        ],
+        "sourceSection": "Fever and Your Baby > Fever in newborns",
+        "claimLabel": "fever aap over3 to under6 threshold",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "AAP says a child between 3 and 6 months with a fever of 101°F (38.3°C) or greater may need the doctor notified; preserve the source’s age wording.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Fever and Your Baby",
+            "Fever in newborns"
+          ]
+        }
+      },
+      "fever-aap-measurement-method": {
+        "sourceIds": [
+          "aap-fever-baby"
+        ],
+        "sourceSection": "Fever and Your Baby > What’s considered a fever > Rectal temperature for infants; How do I know if my baby has a fever?",
+        "claimLabel": "fever aap measurement method",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "AAP describes rectal temperature as most reliable for infants, notes that axillary cutoffs may differ, and advises against ear thermometers under 6 months.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Fever and Your Baby",
+            "What’s considered a fever",
+            "Rectal temperature for infants",
+            "How do I know if my baby has a fever?"
+          ]
+        }
+      },
+      "fever-aap-under3-threshold": {
+        "sourceIds": [
+          "aap-fever-baby"
+        ],
+        "sourceSection": "Fever and Your Baby > Fever in newborns",
+        "claimLabel": "fever aap under3 threshold",
+        "claimTextReviewStatus": "provisional_pending_independent_revision3_review",
+        "claimText": "AAP advises calling the pediatrician immediately for a baby 3 months of age or younger with a rectal temperature of 100.4°F (38°C) or higher.",
+        "sourceAnchor": {
+          "headingPath": [
+            "Fever and Your Baby",
+            "Fever in newborns"
+          ]
+        }
+      }
+    },
+    "reviewStatus": "provisional_text_and_source_anchors_pending_independent_review"
+  }
+}

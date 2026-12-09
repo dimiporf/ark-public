@@ -1,0 +1,15 @@
+.gradle/
+**/.gradle/
+**/build/
+**/.dart_tool/
+**/.idea/
+**/.kotlin/
+**/local.properties
+*.iml
+*.apk
+*.task
+*.gguf
+*.hprof
+*.log
+.flutter-plugins-dependencies
+delivery/s26-ultra/ui-tests/*.png

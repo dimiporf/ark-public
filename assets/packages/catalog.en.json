@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "ark.math.en",
+      "title": "Mathematics",
+      "summary": "Three offline educational references for percentages, measurement, and scale drawings.",
+      "iconKey": "mathematics",
+      "categories": [
+        "mathematics"
+      ],
+      "version": 2,
+      "requiredTopics": [
+        "mathematics"
+      ],
+      "assets": [
+        "assets/modules/math.en.json"
+      ]
+    },
+    {
+      "id": "ark.first_aid.en",
+      "title": "First aid",
+      "summary": "Offline first-aid information with source links; content is not clinically reviewed.",
+      "iconKey": "first_aid",
+      "categories": [
+        "first_aid"
+      ],
+      "version": 7,
+      "requiredTopics": [
+        "scene-safety",
+        "severe-bleeding",
+        "adult-child-choking",
+        "infant-choking",
+        "burns",
+        "anaphylaxis",
+        "poisoning",
+        "snakebite",
+        "heat-stroke",
+        "hypothermia",
+        "stroke",
+        "seizure",
+        "ankle-fracture",
+        "adult-cpr-aed",
+        "heart-attack",
+        "asthma-attack",
+        "shock",
+        "fainting",
+        "head-injury",
+        "chemical-eye-splash",
+        "nosebleed",
+        "drowning",
+        "electrical-injury",
+        "frostbite",
+        "hypoglycemia",
+        "hyperglycemia-dka",
+        "soft-tissue-injury",
+        "minor-wound-infection-tetanus",
+        "dental-injury",
+        "nonchemical-eye-injury",
+        "animal-bite",
+        "insect-bite-sting",
+        "chemical-skin-exposure",
+        "internal-bleeding",
+        "chest-injury",
+        "abdominal-injury",
+        "heat-exhaustion",
+        "dehydration",
+        "pediatric-fever",
+        "opioid-overdose",
+        "unresponsive-breathing"
+      ],
+      "assets": [
+        "assets/modules/first_aid.en.json"
+      ]
+    },
+    {
+      "id": "ark.emergency_core.en",
+      "title": "Emergency essentials",
+      "summary": "Water, food safety, shelter, communication, and navigation guidance.",
+      "iconKey": "emergency_core",
+      "categories": [
+        "water",
+        "food",
+        "shelter",
+        "navigation",
+        "communications"
+      ],
+      "version": 2,
+      "requiredTopics": [
+        "water",
+        "food",
+        "shelter",
+        "navigation",
+        "communications"
+      ],
+      "assets": [
+        "assets/modules/emergency_core.en.json"
+      ]
+    }
+  ]
+}

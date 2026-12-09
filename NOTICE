@@ -1,0 +1,18 @@
+ARK — Archived Resources and Knowledge
+Copyright 2026 ARK contributors
+
+The Apache License 2.0 in LICENSE applies to the original ARK software
+and project documentation in this snapshot. ARK branding and promotional
+artwork are excluded from this software license. External source material
+and notices remain subject to their respective terms.
+
+Qwen2.5-0.5B-Instruct is published by Qwen under Apache License 2.0.
+ARK's model setup downloads a pinned LiteRT Community conversion.
+The weights are distributed separately by their provider.
+Upstream: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+Conversion: https://huggingface.co/litert-community/Qwen2.5-0.5B-Instruct
+
+The Gradle wrapper is from the Gradle project. Its JAR contains its
+upstream license file. Flutter, Dart, MediaPipe, and other
+dependencies retain their upstream terms. Knowledge references identify
+their original sources in the corresponding modules under assets/modules.

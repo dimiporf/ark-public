@@ -1,0 +1,7 @@
+<resources>
+    <color name="ark_brand">#145A49</color>
+    <color name="ark_icon_background">#145A49</color>
+    <color name="ark_splash_background">#102F28</color>
+    <color name="ark_splash_foreground">#F4F6F2</color>
+    <color name="ark_surface_light">#F4F6F2</color>
+</resources>

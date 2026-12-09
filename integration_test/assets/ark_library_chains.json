@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "MATH-01",
+    "title": "Water reserve for a group",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1dv95xw"
+    },
+    "turns": [
+      "We have 4 people and 18 liters of stored water. How many days does that cover if we plan 3 liters per person per day?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-02",
+    "title": "Scale a camp recipe",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Cooking/comments/1hv7gnn"
+    },
+    "turns": [
+      "A recipe serves 40 but we need 5 servings. How should I scale the ingredient amounts, and which measurements need care?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-03",
+    "title": "Estimate travel time",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/MathHelp/comments/jno9lf"
+    },
+    "turns": [
+      "Our route is 12 kilometers and our planned walking pace is 3 kilometers per hour. How long should we budget, before breaks?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-04",
+    "title": "Convert map distance",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/MathHelp/comments/kvue2z"
+    },
+    "turns": [
+      "My map scale is 1:50,000 and the route measures 6 centimeters. What ground distance does that represent?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-05",
+    "title": "Share water fairly",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1e3fuzx"
+    },
+    "turns": [
+      "There are 12 liters for 4 people for 2 days. How can I divide the amount per person per day, while keeping cooking water separate?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-06",
+    "title": "Compare water plans",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1766x56"
+    },
+    "turns": [
+      "One plan stores 2 liters per person daily and another 3.5 liters. For 3 people over 7 days, how much extra storage does the larger plan require?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-07",
+    "title": "Divide food portions",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Cooking/comments/1c4g24o"
+    },
+    "turns": [
+      "I have 900 grams of dry food for 3 people for 2 meals. What is the equal portion per person per meal?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-08",
+    "title": "Measure a garden bed",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/vegetablegardening/comments/1i9f0cw"
+    },
+    "turns": [
+      "A rectangular bed is 1.2 meters by 2.5 meters. What is its area, and how many plants fit at 30-centimeter spacing?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-09",
+    "title": "Fuel runtime estimate",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/prepping/comments/1wckfl8/new_to_preppering_and_i_need_some_advices/"
+    },
+    "turns": [
+      "A power bank has 500 watt-hours and a lamp uses 10 watts. What is the ideal runtime, and what losses should I account for?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "MATH-10",
+    "title": "Budget unit price",
+    "library": {
+      "name": "Mathematics",
+      "id": "math"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1tcw9ak/prepping_for_the_poorbroke/"
+    },
+    "turns": [
+      "A 2-kilogram bag costs 6 euros and a 750-gram bag costs 2.70 euros. Which is cheaper per kilogram?",
+      "From your method, what quantities and units should I write down first?",
+      "Now change the scenario to 3 people for 4 days. Show the calculation and check the units.",
+      "What assumptions could make this estimate wrong, and how can I verify the result with a quick sanity check?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-01",
+    "title": "Severe bleeding",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/prepping/comments/1iptkpg/top_10_traumas_to_prep_for_in_first_aid_kit/"
+    },
+    "turns": [
+      "Someone has a deep leg cut with heavy bleeding. What should I do first while getting emergency help?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-02",
+    "title": "Burn at camp",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://111.wales.nhs.uk/Encyclopaedia/b/article/burnsandscalds/"
+    },
+    "turns": [
+      "A person has a painful burn from hot water. What immediate first aid is appropriate and when is it urgent?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-03",
+    "title": "Possible hypothermia",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.weather.gov/safety/cold-during"
+    },
+    "turns": [
+      "A wet hiker is confused and shivering in cold wind. What should happen now?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-04",
+    "title": "Heat illness",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety/heat-check.html/"
+    },
+    "turns": [
+      "A person working outdoors is dizzy, weak, and very hot. What warning signs make this an emergency?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-05",
+    "title": "Snake bite",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites"
+    },
+    "turns": [
+      "A hiker reports a snake bite on the lower leg. What should we do while contacting emergency services?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-06",
+    "title": "Allergic reaction",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid?locale=en&term=A"
+    },
+    "turns": [
+      "A friend develops swelling and breathing difficulty after eating. What is the safest immediate response?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-07",
+    "title": "Choking",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://111.wales.nhs.uk/encyclopaedia/f/article/firstaid/"
+    },
+    "turns": [
+      "An adult suddenly cannot speak or breathe while eating. How should I respond and when do I call emergency services?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-08",
+    "title": "Sprained ankle",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/1c1ug5u"
+    },
+    "turns": [
+      "A hiker twists an ankle far from the trailhead. What should I assess before deciding whether to move?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-09",
+    "title": "Possible poisoning",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.nhs.uk/Conditions/Poisoning/"
+    },
+    "turns": [
+      "A child may have swallowed an unknown household chemical. What should I do immediately and what information should I gather?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "FIRST_AID-10",
+    "title": "First aid kit limits",
+    "library": {
+      "name": "First aid",
+      "id": "first_aid"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1b2loaz"
+    },
+    "turns": [
+      "I have a basic first aid kit but little training. What should I learn first, and when should I avoid trying a procedure myself?",
+      "What urgent warning signs should I look for, and what should I tell emergency services?",
+      "Given that detail, what safe first steps can a bystander take while waiting for professional help?",
+      "What common actions should I avoid, and what new symptom would change the urgency?"
+    ]
+  },
+  {
+    "id": "WATER-01",
+    "title": "Clear stream water",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/u6b6kz"
+    },
+    "turns": [
+      "I found clear water in a stream while hiking. Is filtering enough, or should I also disinfect it?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-02",
+    "title": "Murky pond treatment",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/1ode8ed"
+    },
+    "turns": [
+      "The only nearby source is a muddy pond. How should I think about removing sediment and making it safer?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-03",
+    "title": "Boil versus filter",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/ex9kez"
+    },
+    "turns": [
+      "I have a cloth, a backpacking filter, and a stove. What does each step do and what does it not remove?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-04",
+    "title": "Water supply for family",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/wqnnvb/prepping-water-for-family-of-4-dog/"
+    },
+    "turns": [
+      "We need to plan stored water for a family and a dog. What factors should we include before estimating an amount?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-05",
+    "title": "Rainwater collection",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/TwoXPreppers/comments/1rtmnvi/rain_barrels_for_drinking_water_how_bad_would_it/"
+    },
+    "turns": [
+      "Can rain barrel water be used for drinking in an emergency? What collection and treatment issues matter?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-06",
+    "title": "Water storage containers",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1ws5r9z/backup_water_supply_storage/"
+    },
+    "turns": [
+      "I want to store water at home for an outage. Which containers and storage conditions should I consider?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-07",
+    "title": "Chemical contamination concern",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.cdc.gov/water-emergency/about/"
+    },
+    "turns": [
+      "A stream near farmland has an unusual smell. Would boiling make it safe, and what should I do instead?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-08",
+    "title": "Boil water advisory",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html"
+    },
+    "turns": [
+      "Local authorities issued a boil-water advisory. What household water uses should I check and how do I follow the notice?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-09",
+    "title": "Sanitation without running water",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1hhw4pd"
+    },
+    "turns": [
+      "Our water is off for several days. How can we manage hand hygiene and waste safely with limited water?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "WATER-10",
+    "title": "Filter clogged",
+    "library": {
+      "name": "Water & sanitation",
+      "id": "water"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/11wi2ya"
+    },
+    "turns": [
+      "My portable water filter slowed down after muddy water. What can I safely check, and when should I stop relying on it?",
+      "Based on that source, what contamination risks remain even if the water looks clear?",
+      "I only have [describe available supplies]. Which safer option fits, and which contaminants would it not address?",
+      "How should I store the treated water and keep the collection process from contaminating it again?"
+    ]
+  },
+  {
+    "id": "FOOD-01",
+    "title": "Food after outage",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/foodsafety/comments/1tcikh2/power_out_leftovers_still_safe/"
+    },
+    "turns": [
+      "The power was out overnight and the fridge temperature is unknown. Which leftovers should I keep or discard?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-02",
+    "title": "Simple camp meal",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/og1gym"
+    },
+    "turns": [
+      "I am new to camping and have a small stove and one pot. What kind of simple meal should I plan?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-03",
+    "title": "Scale a recipe",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/cookingforbeginners/comments/bv7eml"
+    },
+    "turns": [
+      "I need to reduce a recipe from six servings to two. How should I scale ingredients and cooking time?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-04",
+    "title": "Rice with limited fuel",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/cookingforbeginners/comments/1c4g24o"
+    },
+    "turns": [
+      "I have rice, a pot, and limited fuel. How can I cook it reliably without wasting water or heat?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-05",
+    "title": "Substitute an ingredient",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Cooking/comments/poeew8/what_are_some_recipe_red_flags/"
+    },
+    "turns": [
+      "A recipe calls for an ingredient I do not have. What should I check before choosing a substitute?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-06",
+    "title": "Food in a cooler",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.cdc.gov/foodsafety/food-safety-during-a-power-outage.html"
+    },
+    "turns": [
+      "The power is out and I have a cooler with ice. How should I prioritize perishable food and monitor safety?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-07",
+    "title": "One-pot pantry meal",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/budgetcooking/comments/1sdlvpc"
+    },
+    "turns": [
+      "I have beans, rice, canned tomatoes, and one pot. What meal can I make, and what cooking details should I confirm?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-08",
+    "title": "Cooking for allergies",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/cooking/comments/1x9zq2"
+    },
+    "turns": [
+      "I am cooking for someone with a serious food allergy using shared camp equipment. What cross-contact questions should I ask?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-09",
+    "title": "Cooking at altitude",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/ooadpe"
+    },
+    "turns": [
+      "At a high campsite, beans take much longer to cook. Why might that happen and what practical adjustments can help?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "FOOD-10",
+    "title": "Safe stove location",
+    "library": {
+      "name": "Food & cooking",
+      "id": "food"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.rei.com/learn/expert-advice/camping-basics.html"
+    },
+    "turns": [
+      "Can I cook inside a tent vestibule during rain? What are the fire and carbon monoxide risks?",
+      "Given those ingredients and limited equipment, what is a simple safe preparation plan?",
+      "Now assume I have little clean water and fuel. What can I change without making the meal unsafe?",
+      "How should I handle leftovers and what signs are not reliable for judging food safety?"
+    ]
+  },
+  {
+    "id": "GROWING-01",
+    "title": "Beginner vegetable bed",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/vegetablegardening/comments/1qpk865/complete_beginner_i_am_so_lost/"
+    },
+    "turns": [
+      "I am a beginner and want to grow tomatoes, carrots, and zucchini. Where should I start?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-02",
+    "title": "Container seedlings",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/gardening/comments/1tfwds2/beginner_container_garden_questions/"
+    },
+    "turns": [
+      "Two seedlings sprouted in each small container. Should I thin them or move one?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-03",
+    "title": "Patio garden",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/vegetablegardening/comments/1j1u1c2"
+    },
+    "turns": [
+      "I have a sunny patio and want to grow a few vegetables in containers. Which factors should guide my first choices?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-04",
+    "title": "Small-space crops",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/gardening/comments/1r8rfxp/small_space_gardening_suggestions_or_tips/"
+    },
+    "turns": [
+      "I have a small balcony and want herbs and vegetables for cooking. What should I consider first?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-05",
+    "title": "Companion planting",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/containergardening/comments/1pyevtv/companion_planting_andor_living_mulch_when/"
+    },
+    "turns": [
+      "Can companion planting work in pots, and what spacing or water competition should I consider?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-06",
+    "title": "Hot climate containers",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/gardening/comments/1fzovps"
+    },
+    "turns": [
+      "My container garden dries out quickly in hot weather. How can I adjust watering and placement?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-07",
+    "title": "Soil for containers",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/containergardening/comments/uosae7"
+    },
+    "turns": [
+      "Can I use ordinary garden soil in pots, or should I use a different growing mix?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-08",
+    "title": "Pest damage",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/gardening/comments/1qzkg8v/as_a_beginner_gardener_is_there_any_common_sense/"
+    },
+    "turns": [
+      "Something is eating holes in my vegetable leaves. How can I inspect the plant before choosing a control method?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-09",
+    "title": "Saving seeds",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/gardening/comments/1emg00d"
+    },
+    "turns": [
+      "I want to save seeds from this year's vegetables. Which crops are suitable and how should I store seeds?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "GROWING-10",
+    "title": "Garden crop rotation",
+    "library": {
+      "name": "Food growing",
+      "id": "growing"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/UrbanHomestead/comments/1jtsmb1"
+    },
+    "turns": [
+      "How should I plan next season's vegetable beds to avoid repeating the same crops in the same soil?",
+      "Using your previous recommendation, what growing conditions should I check before choosing a variety or container?",
+      "My available space/light/water is [describe]. How would you adapt the plan and what should I monitor first?",
+      "How can I tell whether the plant is improving, and how should I harvest or store the crop safely?"
+    ]
+  },
+  {
+    "id": "SHELTER-01",
+    "title": "Tent in heavy rain",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/17xxdmp"
+    },
+    "turns": [
+      "We will reach camp in heavy rain. How can I keep the tent interior dry while setting it up?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-02",
+    "title": "Avoid flooding campsite",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1gvvdmv"
+    },
+    "turns": [
+      "The ground looked flat but pooled water under our tent after rain. How can I recognize a safer campsite?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-03",
+    "title": "Tarp shelter choice",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1lji4kp/to_tarp_or_not_to_tarp/"
+    },
+    "turns": [
+      "I am considering a tarp instead of a tent for a rainy trip. What tradeoffs should I think through?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-04",
+    "title": "Cold ground insulation",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1sz474j/camping_in_the_rain/"
+    },
+    "turns": [
+      "My sleeping area is damp and cold. What can I do to reduce heat loss from the ground?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-05",
+    "title": "Wind exposure",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingandHiking/comments/ttzej9"
+    },
+    "turns": [
+      "Strong wind is expected at camp. Where should I pitch a tent and what should I secure?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-06",
+    "title": "Bivy for first timer",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1u2s0e3/camping_in_the_rain/"
+    },
+    "turns": [
+      "I am trying a bivy shelter for the first time. What should I practice before depending on it overnight?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-07",
+    "title": "Wet tent packing",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingGear/comments/1u8uww7/prepping_the_tent_for_2_camping_trips_in_2_and_3/"
+    },
+    "turns": [
+      "My tent is wet at departure and I cannot dry it immediately. How should I pack and dry it later?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-08",
+    "title": "Emergency shelter without tent",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/16kimxl"
+    },
+    "turns": [
+      "I am caught outdoors without a tent as rain starts. What immediate shelter priorities matter most?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-09",
+    "title": "Shelter near trees",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/um5sso"
+    },
+    "turns": [
+      "Where should I avoid pitching a temporary shelter during a storm with falling branches and runoff?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "SHELTER-10",
+    "title": "Tarp and groundsheet",
+    "library": {
+      "name": "Shelter",
+      "id": "shelter"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1xpwzhs/my_tent_is_elevated_on_a_wooden_platform_and_its_wet/"
+    },
+    "turns": [
+      "Water is getting under my tent floor. How can I inspect the setup and reduce water ingress?",
+      "Given the site and weather details, what hazards should I rule out before setting up?",
+      "I only have [tarp/tent/blanket/etc.]. How would you adapt the shelter while preserving ventilation and insulation?",
+      "The weather has worsened and someone is getting cold. What signs mean we should leave or seek rescue?"
+    ]
+  },
+  {
+    "id": "ENERGY-01",
+    "title": "Fire in wet conditions",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/1sbr8iw/starting_fire_in_worst_conditions_possible/"
+    },
+    "turns": [
+      "After rain, how should I think about finding dry tinder and deciding whether making a fire is realistic?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-02",
+    "title": "Campfire basics",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.rei.com/learn/expert-advice/campfire-basics.html"
+    },
+    "turns": [
+      "I want to make a small campfire where fires are allowed. What should I check before lighting it?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-03",
+    "title": "Fire ban decision",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/k1my7d"
+    },
+    "turns": [
+      "A dry, windy day makes me unsure whether to light a fire. How should I check restrictions and choose a safer cooking option?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-04",
+    "title": "Fuel conservation",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/prepping/comments/1x7dxfk/how_to_prepare_for_country_wide_power_outage/"
+    },
+    "turns": [
+      "During a power outage, how can I prioritize limited cooking fuel for several days?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-05",
+    "title": "Portable generator safety",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+    },
+    "turns": [
+      "I want to run a generator during an outage. Where can it be used safely and what should never be connected indoors?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-06",
+    "title": "Battery runtime",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1wckfl8/new_to_preppering_and_i_need_some_advices/"
+    },
+    "turns": [
+      "I have a small battery station and need light and phone charging. How should I estimate runtime and prioritize loads?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-07",
+    "title": "Solar charging plan",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1u14lan"
+    },
+    "turns": [
+      "Can a small solar panel keep a phone and radio charged during a long outage? What variables determine whether it will work?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-08",
+    "title": "Indoor heating alternative",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.redcross.org/take-a-class/resources/guidelines"
+    },
+    "turns": [
+      "The power is out in cold weather. What safer ways can I stay warm without using an outdoor stove or grill indoors?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-09",
+    "title": "Extinguish a campfire",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/1bqs3jt"
+    },
+    "turns": [
+      "I have finished cooking over a fire. How do I confirm it is fully out before leaving?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "ENERGY-10",
+    "title": "Fire starter comparison",
+    "library": {
+      "name": "Fire & energy",
+      "id": "energy"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/1fzgl6j"
+    },
+    "turns": [
+      "I am choosing between matches, a lighter, and a ferro rod for an emergency kit. What are the tradeoffs and backup needs?",
+      "Based on that setup, what materials and weather conditions matter most before attempting this?",
+      "Now assume the first attempt fails and the weather worsens. What safer alternative should I choose?",
+      "What hazards should I monitor, and how do I make the area safe when finished?"
+    ]
+  },
+  {
+    "id": "TOOLS-01",
+    "title": "Broken tent zipper",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1slazli/tent_zipper_repairs_question/"
+    },
+    "turns": [
+      "My tent zipper will not close. How can I tell whether it is stuck, misaligned, or damaged?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-02",
+    "title": "Zipper slider repair",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/DurstonGearheads/comments/1tlt69y/broken_zipper/"
+    },
+    "turns": [
+      "The zipper slider came off during a trip. What temporary fix could keep the shelter usable tonight?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-03",
+    "title": "Tent pole snapped",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingGear/comments/ys0caz"
+    },
+    "turns": [
+      "A tent pole snapped in the field. What safe temporary supports might work until I can replace it?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-04",
+    "title": "Torn rain jacket",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1m9tvxr"
+    },
+    "turns": [
+      "My rain jacket tore near a seam. What patching options should I consider before rain starts?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-05",
+    "title": "Leaking water container",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingGear/comments/1ecs5xg"
+    },
+    "turns": [
+      "A water container has a small leak. Can I patch it without contaminating drinking water?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-06",
+    "title": "Stove will not light",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/1xcx7qu/brand_new_coleman_bottle_top_stove_and_propane/"
+    },
+    "turns": [
+      "My camp stove will not light. What basic checks are safe, and when should I stop and replace it?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-07",
+    "title": "Loose pack strap",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/camping/comments/16h2vk5"
+    },
+    "turns": [
+      "A backpack strap is coming loose on trail. How can I make a temporary repair that will not fail suddenly?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-08",
+    "title": "Repair kit contents",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.rei.com/learn/expert-advice/ten-essentials.html"
+    },
+    "turns": [
+      "I want a compact outdoor repair kit. Which repairs should it cover and what tools are unnecessary for a day hike?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-09",
+    "title": "Wet phone charging port",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingGear/comments/1t6gcer"
+    },
+    "turns": [
+      "My phone got wet and will not charge. What should I do before trying a cable or power bank?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "TOOLS-10",
+    "title": "Tool safety basics",
+    "library": {
+      "name": "Tools & repairs",
+      "id": "tools"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Bushcraft/comments/1e45xyx"
+    },
+    "turns": [
+      "I am new to using a camp knife and small saw. What basic safety habits should I practice first?",
+      "From the previous answer, what inspection can I do with the tools I actually have?",
+      "I am outdoors now and cannot get a replacement part. What temporary repair is low-risk, and what should I not improvise?",
+      "How can I test the repair safely before relying on it in bad weather?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-01",
+    "title": "Realize I am lost",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/hiking/comments/1s4coj7/what_to_do_if_you_get_lost_while_hiking_and_how/"
+    },
+    "turns": [
+      "I think I have lost the trail and do not recognize the area. What should I do first?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-02",
+    "title": "Map and compass basics",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/PacificCrestTrail/comments/1bfc13n/how_to_navigate_by_map_and_compass/"
+    },
+    "turns": [
+      "I have a paper map and compass but have not used them together. How do I orient the map and plan a bearing?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-03",
+    "title": "GPS battery low",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/WildernessBackpacking/comments/1u2nzyg/how_did_you_learn_to_navigate_without_a_device/"
+    },
+    "turns": [
+      "My phone GPS works but the battery is low and there is no signal. What should I save or record now?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-04",
+    "title": "Trail junction confusion",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/hiking/comments/1l6evwg/tips_for_navigating_where_trails_are_easy_to_lose/"
+    },
+    "turns": [
+      "At a junction, I am unsure which path matches my route. What features should I compare before continuing?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-05",
+    "title": "Night navigation",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingandHiking/comments/18jw11u"
+    },
+    "turns": [
+      "Darkness is approaching and I am uncertain of my location. Should I keep moving or stop, and what factors matter?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-06",
+    "title": "Route plan and turnaround",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingandHiking/comments/i9zki2"
+    },
+    "turns": [
+      "How should I plan a route with a turnaround time and alternate exit if weather worsens?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-07",
+    "title": "Poor visibility",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingandHiking/comments/1u2s0e3/camping_in_the_rain/"
+    },
+    "turns": [
+      "Fog has reduced visibility on an exposed trail. How can I avoid walking farther into danger?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-08",
+    "title": "River crossing on route",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/hiking/comments/1ubfik1/have_you_ever_gotten_lost_what_happened_and_how/"
+    },
+    "turns": [
+      "My planned route reaches a flooded stream. How should I decide whether to turn back or wait?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-09",
+    "title": "Using sun direction",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/Survival/comments/1auh8gl"
+    },
+    "turns": [
+      "Can the sun help me estimate direction in unfamiliar terrain, and what makes that estimate unreliable?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "NAVIGATION-10",
+    "title": "Share location with rescuers",
+    "library": {
+      "name": "Navigation",
+      "id": "navigation"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/CampingandHiking/comments/1ux3vnn/tips_for_a_first_time_bivouacker/"
+    },
+    "turns": [
+      "I may need rescue but cannot describe my exact location. What information can help rescuers find me?",
+      "Using the route details you just gave, what should I check on the map before moving?",
+      "I have no signal and my battery is low. How can I use the remaining tools without guessing my location?",
+      "If I still cannot confirm my position, what is the safest next action and what should I communicate to rescuers?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-01",
+    "title": "Family communication plan",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1w1r8pa/new_to_prepping_worried_for_possible_outage/"
+    },
+    "turns": [
+      "Our family wants to stay in touch during a regional outage. What should we plan before phones stop working?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-02",
+    "title": "Beginner radio setup",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/amateurradio/comments/1s4n0hi/beginner_please_help/"
+    },
+    "turns": [
+      "I am new to radio and want emergency communication with family. What should I learn before buying equipment?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-03",
+    "title": "Two-way radios for family",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/amateurradio/comments/1knfu42"
+    },
+    "turns": [
+      "Would handheld radios help a family communicate during an outage, and what limits should I understand?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-04",
+    "title": "Licensing and radio use",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/amateurradio/comments/1621mgl"
+    },
+    "turns": [
+      "Do I need a license to transmit on a two-way or amateur radio in an emergency? How do local rules matter?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-05",
+    "title": "No-cell communication",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/amateurradio/comments/s4xjsl"
+    },
+    "turns": [
+      "I want a communication plan that does not depend on cellular service. What options should I compare?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-06",
+    "title": "Weather alerts",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/amateurradio/comments/1u1nswc"
+    },
+    "turns": [
+      "What is a practical way to receive weather alerts when home internet and cell service are down?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-07",
+    "title": "Satellite messenger",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.rei.com/learn/expert-advice/emergency-preparedness-basics.html"
+    },
+    "turns": [
+      "Would a satellite messenger help on a remote trip? What should I test and share before relying on it?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-08",
+    "title": "Radio range and terrain",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/amateurradio/comments/1m8g8f4"
+    },
+    "turns": [
+      "A handheld radio claims long range. What terrain, antenna, and repeater factors affect real coverage?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-09",
+    "title": "Emergency message format",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1br57mj/walk_me_through_your_1st_24_hrs_week_month_no/"
+    },
+    "turns": [
+      "If I need to report an emergency by radio or text, what concise information should I send first?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  },
+  {
+    "id": "COMMUNICATION-10",
+    "title": "Phone battery preservation",
+    "library": {
+      "name": "Communications",
+      "id": "communication"
+    },
+    "source": {
+      "title": "discussion/resource",
+      "url": "https://www.reddit.com/r/preppers/comments/1xnejn3/first_time_prepper_dont_know_where_to_start/"
+    },
+    "turns": [
+      "During a long outage, how can I preserve phone battery while staying able to receive important alerts?",
+      "From the options you described, which works with my stated range and local rules?",
+      "Assume mobile networks and mains power are unavailable. What should my backup plan be?",
+      "What short message should I send, how can I conserve power, and how will I know the message was received?"
+    ]
+  }
+]
